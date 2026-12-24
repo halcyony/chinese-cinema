@@ -9,7 +9,7 @@
 - Dramas are ordered with playable ones first. Six Judge Bao and Judge Dee series have no source but stay on `tv-judge`, because the owner may add his own copies.
 - One indexer (100 requests a day) ran out during the check, so a few dropped titles may have a source there. Films had usenet copies about as often without it.
 
-- YouTube shows (`data/youtube.json`): dramas a channel offers in full on YouTube get their own id (`huayu-...`), a details page and one play file per episode. Nuvio plays them itself (YouTube ids are supported from TV app 1.1.0); a second source opens the YouTube app. First show: 包青天 (1993), 236 episodes in 41 cases, from 华视戏剧频道. Not yet tried on the TV.
+- YouTube shows (`data/youtube.json`): dramas a channel offers in full on YouTube get their own id (`huayu-...`), a details page and one play file per episode. Nuvio plays them itself (YouTube ids are supported from TV app 1.1.0); a second source opens the YouTube app. First show: 包青天 (1993), 236 episodes in 41 cases, from 华视戏剧频道. Tested in Nuvio Desktop on 24 Dec 2026: plays at 1080p, subtitles are in the picture, skipping, resume and next episode work. Not yet tried on the TV.
 
 ## Change something
 1. Edit `data/picks.txt` (tile id, `m` or `s`, TMDB ids in order) and, for new titles, `data/dbx.json` (title, year, poster).
