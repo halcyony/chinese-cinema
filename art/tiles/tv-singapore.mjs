@@ -1,0 +1,34 @@
+import {W,H,rng,f,frame} from '../lib.mjs';
+function t(){
+ const r=rng(44);let s=`<rect width="${W}" height="${H}" fill="url(#sky)"/><ellipse cx="860" cy="330" rx="420" ry="170" fill="#ffc070" opacity=".75" filter="url(#b70)"/>`;
+ s+=[[220,120,380],[760,80,300],[1120,170,330]].map(([x,y,w])=>`<ellipse cx="${x}" cy="${y}" rx="${w/2}" ry="13" fill="#ffb888" opacity=".4" filter="url(#b10)"/>`).join('');
+ // HDB blocks
+ const hdb=(x,y,w,c,wc)=>{let o=`<rect x="${x}" y="${y}" width="${w}" height="${470-y}" fill="${c}"/><rect x="${x+w*.4}" y="${y-18}" width="${w*.2}" height="18" fill="${c}"/>`;for(let yy=y+12;yy<420;yy+=17){o+=`<path d="M${x} ${yy+11}h${w}" stroke="#9fe0d6" stroke-opacity=".25" stroke-width="2"/>`;for(let xx=x+8;xx<x+w-10;xx+=16)if(r()<.45)o+=`<rect x="${xx}" y="${yy}" width="8" height="8" fill="${wc}" opacity="${f(.35+r()*.6)}"/>`}return o};
+ s+=hdb(40,170,150,'#22707a','#ffd9a0')+hdb(330,215,130,'#2c7f86','#ffd9a0')+hdb(585,120,140,'#1f6873','#ffd9a0')+hdb(790,185,170,'#2b7b83','#ffd9a0')+hdb(1050,95,150,'#1c606c','#ffd9a0');
+ // shophouses
+ const cols=['#1f8f8a','#e58a3c','#d9667a','#e9c46a','#4f7fb5','#5fae86','#d96b45','#8d6bb0'];
+ let x=-30;[0,1,2,3,4,5,6,7,0].forEach((ci,i)=>{const w=160,c=cols[ci],top=318+(i%3)*14;
+  s+=`<path d="M${x} ${top}L${x+12} ${top-34}H${x+w-12}L${x+w} ${top}Z" fill="#7a2f28"/>`+Array.from({length:11},(_,k)=>`<path d="M${x+18+k*12.4} ${top-32}l${(k-5)*1.4} 30" stroke="#a8473a" stroke-width="3"/>`).join('');
+  s+=`<rect x="${x}" y="${top}" width="${w}" height="${590-top}" fill="${c}"/><rect x="${x}" y="${top}" width="${w}" height="10" fill="#f8e6c8"/><rect x="${x}" y="${top}" width="7" height="${590-top}" fill="#f8e6c8" opacity=".8"/><rect x="${x+w-7}" y="${top}" width="7" height="${590-top}" fill="#f8e6c8" opacity=".8"/>`;
+  for(let k=0;k<3;k++){const wx=x+17+k*45,wy=top+28,h=462-wy;s+=`<path d="M${wx} ${wy+18}Q${wx+18} ${wy-12} ${wx+36} ${wy+18}V${wy+h}H${wx}Z" fill="#f8e6c8"/><path d="M${wx+5} ${wy+19}Q${wx+18} ${wy} ${wx+31} ${wy+19}Z" fill="#ffd27a"/><rect x="${wx+5}" y="${wy+23}" width="26" height="${h-28}" fill="${(i+k)%3?'#17464c':'#ffc766'}"/><path d="M${wx+18} ${wy+23}v${h-28}" stroke="${c}" stroke-width="3"/>`+Array.from({length:6},(_,j)=>`<path d="M${wx+7} ${wy+32+j*(h-44)/6}h22" stroke="#f8e6c8" stroke-opacity=".35" stroke-width="2"/>`).join('')}
+  s+=`<rect x="${x}" y="468" width="${w}" height="18" fill="#f8e6c8"/>`+Array.from({length:8},(_,k)=>`<path d="M${x+12+k*19} 470l7 7l-7 7l-7 -7z" fill="${cols[(ci+3)%8]}"/>`).join('');
+  s+=`<path d="M${x+14} 590V524Q${x+80} 468 ${x+146} 524V590Z" fill="#2a1a22"/><path d="M${x+52} 590V528Q${x+80} 510 ${x+108} 528V590Z" fill="#ffc061"/><path d="M${x+80} 520V590M${x+52} 548H${x+108}" stroke="#7a3a20" stroke-width="3"/><rect x="${x+24}" y="538" width="20" height="34" fill="#ffd58a" opacity=".8"/><rect x="${x+116}" y="538" width="20" height="34" fill="#ffd58a" opacity=".8"/>`;x+=w});
+ for(const[x,c,tx,txt]of[[686,'#ffb63d','#ffe2a8','药材'],[846,'#5de8d8','#d8fff8','书局']])s+=`<rect x="${x}" y="478" width="100" height="30" rx="4" fill="#150a26" stroke="${c}" stroke-width="2.5"/><text x="${x+50}" y="500" text-anchor="middle" font-family="Noto Sans CJK SC" font-weight="900" font-size="22" fill="${tx}">${txt}</text>`;
+ s+=`<rect y="330" width="560" height="300" fill="#063036" opacity=".35" filter="url(#b30)"/>`;
+ // palms
+ const palm=(px,py,bx,k)=>{let o=`<path d="M${bx-9*k} 620Q${bx-6} ${py+170} ${px-4*k} ${py}L${px+4*k} ${py}Q${bx+10} ${py+170} ${bx+9*k} 620Z" fill="#082428"/>`;for(const[a,l]of[[-168,150],[-135,140],[-100,100],[-65,125],[-30,150],[0,140],[190,110],[25,100]]){const A=a*Math.PI/180,ex=px+Math.cos(A)*l*k,ey=py+Math.sin(A)*l*k*.7+l*k*.35,mx=px+Math.cos(A)*l*k*.55,my=py+Math.sin(A)*l*k*.75-24*k;o+=`<path d="M${px} ${py}Q${f(mx)} ${f(my)} ${f(ex)} ${f(ey)}" fill="none" stroke="#082428" stroke-width="${5*k}"/>`;for(let u=.14;u<1;u+=.07){const X=(1-u)**2*px+2*u*(1-u)*mx+u*u*ex,Y=(1-u)**2*py+2*u*(1-u)*my+u*u*ey,L=34*k*(1-u*.55);o+=`<path d="M${f(X)} ${f(Y)}q${f(Math.cos(A)*9)} ${f(L*.5)} ${f(Math.cos(A)*16)} ${f(L)}M${f(X)} ${f(Y)}q${f(-Math.sin(A)*5)} ${f(-L*.2)} ${f(Math.cos(A)*14)} ${f(L*.1)}" stroke="#082428" stroke-width="${3.4*k}" fill="none" stroke-linecap="round"/>`}}return o};
+ s+=palm(1192,200,1240,1.05)+palm(655,240,672,.85);
+ // street
+ s+=`<rect y="590" width="${W}" height="130" fill="url(#road)"/><rect y="588" width="${W}" height="7" fill="#f8c88a" opacity=".6"/>`;
+ for(let i=0;i<9;i++)s+=`<ellipse cx="${80+i*152}" cy="${620+r()*16}" rx="${30+r()*30}" ry="5" fill="#ffc061" opacity=".35" filter="url(#b4)"/>`;
+ const wheel=(x,y,R)=>`<circle cx="${x}" cy="${y}" r="${R}" fill="none" stroke="#0a1418" stroke-width="6"/>`+[0,30,60,90,120,150].map(a=>`<path d="M${x-R} ${y}h${2*R}" transform="rotate(${a} ${x} ${y})" stroke="#0a1418" stroke-width="1.5"/>`).join('');
+ // bicycle
+ s+=wheel(700,606,34)+wheel(796,606,34)+`<path d="M700 606L728 562H778L748 606ZM748 606L722 548M778 562L796 606M778 562L772 540h18M712 547h24" fill="none" stroke="#0a1418" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>`;
+ // hawker cart and hawker
+ s+=`<ellipse cx="1030" cy="520" rx="150" ry="100" fill="#ffb347" opacity=".55" filter="url(#b30)"/><g fill="#0d1a1e"><path d="M928 428h204l16 32h-236z" fill="#c8462c"/><path d="M912 460h236q-15 18 -30 0q-15 18 -30 0q-14 18 -29 0q-15 18 -30 0q-15 18 -30 0q-14 18 -29 0q-15 18 -30 0q-14 18 -28 0z" fill="#f2a03c"/><path d="M936 458h7v90h-7zM1116 458h7v90h-7z"/><rect x="925" y="546" width="210" height="56" rx="6"/><rect x="940" y="558" width="180" height="30" fill="#1f8f8a"/><rect x="946" y="524" width="52" height="24" rx="4"/><rect x="1008" y="516" width="44" height="32" rx="5"/><path d="M1004 516q26 -18 52 0z"/>
+ <circle cx="1086" cy="490" r="12"/><path d="M1072 505Q1086 498 1102 507L1108 546H1068ZM1076 512L1050 526l3 8l28 -12z"/></g>`+wheel(960,610,22)+wheel(1102,610,22);
+ s+=[[972,520],[1030,500],[1022,478]].map(([x,y],i)=>`<path d="M${x} ${y}c-30 -34 24 -52 0 -90s18 -54 4 -84" fill="none" stroke="#fff4e4" stroke-width="${18-i*3}" stroke-linecap="round" opacity=".38" filter="url(#b10)"/>`).join('');
+ s+=Array.from({length:30},()=>`<circle cx="${f(560+r()*720)}" cy="${f(330+r()*300)}" r="${f(1.5+r()*3)}" fill="#ffdc9a" opacity="${f(.2+r()*.5)}"/>`).join('');
+ const defs=`<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06424e"/><stop offset=".25" stop-color="#148a8c"/><stop offset=".45" stop-color="#f2a460"/><stop offset=".7" stop-color="#e8704a"/></linearGradient><linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d5a58"/><stop offset="1" stop-color="#051a1e"/></linearGradient>`;
+ return frame('tv-singapore',s,{zh:'本地剧',en:'SINGAPORE DRAMAS',seal:'小红点',shade:'#02161a'},defs)}
+export default t();
