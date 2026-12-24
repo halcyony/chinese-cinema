@@ -1,17 +1,36 @@
 {
  "id": "org.huayu.cinema",
- "version": "1.0.0",
+ "version": "1.1.0",
  "name": "华语影院",
- "description": "Hand-picked Chinese, Cantonese and Hokkien films and dramas. Metadata and posters: TMDB and TheTVDB.",
+ "description": "Hand-picked Chinese, Cantonese and Hokkien films and dramas. Some dramas play from official YouTube channels. Metadata and posters: TMDB and TheTVDB.",
  "types": [
   "movie",
   "series"
  ],
  "resources": [
-  "catalog"
+  "catalog",
+  {
+   "name": "meta",
+   "types": [
+    "series"
+   ],
+   "idPrefixes": [
+    "huayu-"
+   ]
+  },
+  {
+   "name": "stream",
+   "types": [
+    "series"
+   ],
+   "idPrefixes": [
+    "huayu-"
+   ]
+  }
  ],
  "idPrefixes": [
-  "tmdb:"
+  "tmdb:",
+  "huayu-"
  ],
  "catalogs": [
   {

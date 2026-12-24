@@ -5,9 +5,11 @@ db=json.load(open('dbx.json')); db['m310301'][0]='方世玉大破梅花桩'
 picks=collections.OrderedDict()
 for l in open('picks.txt'):
     p=l.split(); picks.setdefault(p[0],[]).append((p[1],p[2:]))
+# dramas that play from an official YouTube channel get their own id, details page and play data
+YT=json.load(open('youtube.json')); ytid={str(y['tmdb']):y['id'] for y in YT}
 def item(k,x):
     t,y,po,_=db[('m' if k=='m' else 't')+x]
-    d={'id':'tmdb:'+x,'type':'movie' if k=='m' else 'series','name':t.replace('\u200e','').strip()}
+    d={'id':ytid[x] if k=='s' and x in ytid else 'tmdb:'+x,'type':'movie' if k=='m' else 'series','name':t.replace('\u200e','').strip()}
     if po: d['poster']=('https://artworks.thetvdb.com/banners/'+po[2:]+'.jpg') if po.startswith('T:') else f'https://image.tmdb.org/t/p/w500/{po}.jpg'
     d['posterShape']='poster'
     if y: d['releaseInfo']=y
@@ -50,7 +52,18 @@ for rid,rt,tiles in ROWS:
         assert src,t
         fo.append({'id':'huayu-'+t,'title':TIT[t],'coverImageUrl':f'{BASE}/tiles/{t}.jpg','focusGifEnabled':False,'tileShape':'LANDSCAPE','hideTitle':True,'heroBackdropUrl':f'{BASE}/tiles/{t}-bg.jpg','sources':src,'catalogSources':[{k:v for k,v in s.items() if k!='provider'} for s in src if s['provider']=='addon']})
     cols.append({'id':'huayu-'+rid,'title':rt,'pinToTop':False,'focusGlowEnabled':True,'viewMode':'TABBED_GRID','showAllTab':False,'folders':fo})
-json.dump({'id':AID,'version':'1.0.0','name':ANAME,'description':'Hand-picked Chinese, Cantonese and Hokkien films and dramas. Metadata and posters: TMDB and TheTVDB.','types':['movie','series'],'resources':['catalog'],'idPrefixes':['tmdb:'],'catalogs':cats},open(OUT+'/addon/manifest.json','w'),ensure_ascii=False,indent=1)
+J=lambda o,f: json.dump(o,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+os.makedirs(OUT+'/addon/meta/series'); os.makedirs(OUT+'/addon/stream/series')
+for y in YT:
+    th=lambda v:f'https://i.ytimg.com/vi/{v}/hqdefault.jpg'
+    m=item('s',str(y['tmdb'])); m.update(releaseInfo=y['year'],description=y['about'],genres=y['genres'],cast=y['cast'],country=y['country'],background=BASE+'/tiles/tv-judge-bg.jpg' if y.get('bg') is None else y['bg'])
+    m['videos']=[{'id':f"{y['id']}:1:{n}",'title':t,'name':t,'season':1,'episode':n,'number':n,'thumbnail':th(v),'runtime':f'{mins} min'} for n,(v,t,mins) in enumerate(y['episodes'],1)]
+    J({'meta':m},f"{OUT}/addon/meta/series/{y['id']}.json")
+    for n,(v,t,mins) in enumerate(y['episodes'],1):
+        h={'bingeGroup':y['id']}
+        J({'streams':[{'name':'YouTube','title':f"{t}\n{y['channel']}",'description':f"{t}\n{y['channel']}",'ytId':v,'behaviorHints':h},{'name':'YouTube 应用','title':'在 YouTube 应用中打开','description':'在 YouTube 应用中打开','externalUrl':'https://www.youtube.com/watch?v='+v}]},f"{OUT}/addon/stream/series/{y['id']}:1:{n}.json")
+own=[{'name':r,'types':['series'],'idPrefixes':['huayu-']} for r in ('meta','stream')]
+json.dump({'id':AID,'version':'1.1.0','name':ANAME,'description':'Hand-picked Chinese, Cantonese and Hokkien films and dramas. Some dramas play from official YouTube channels. Metadata and posters: TMDB and TheTVDB.','types':['movie','series'],'resources':['catalog']+own,'idPrefixes':['tmdb:','huayu-'],'catalogs':cats},open(OUT+'/addon/manifest.json','w'),ensure_ascii=False,indent=1)
 json.dump(cols,open(OUT+'/collections.json','w'),ensure_ascii=False,indent=1)
 print(len(cats),'lists',len(cols),'rows',sum(len(c['folders']) for c in cols),'tiles; entries',sum(len(json.load(open(f'{OUT}/addon/catalog/{c["type"]}/{c["id"]}.json'))['metas']) for c in cats))
 for t in ('era-60','era-70','era-80','era-90','era-00'): print(t,len(picks[t][0][1]),' '.join(db['m'+x][0] for x in picks[t][0][1][:10]))

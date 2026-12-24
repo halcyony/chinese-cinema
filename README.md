@@ -13,6 +13,7 @@ You also need an add-on that provides film details for TMDB ids (AIOMetadata, fo
 ## What is here
 - `tiles/`: the cover images. `-bg` versions have no title.
 - `addon/`: the lists, as a static Stremio add-on.
+- `addon/meta/` and `addon/stream/`: details and YouTube ids for dramas that a channel offers in full on YouTube.
 - `collections.json`: the rows and tiles.
 - `art/`: the drawings as code. `data/`: the picks and the build script.
 
