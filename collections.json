@@ -1,0 +1,1874 @@
+[
+ {
+  "id": "huayu-xin",
+  "title": "新片新剧",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "huayu-new-movies",
+    "title": "新片",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/new-movies.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/new-movies-bg.jpg",
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "新片",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.desc",
+      "filters": {
+       "withOriginalLanguage": "zh|cn",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "热门",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "zh|cn",
+       "voteCountGte": 20,
+       "releaseDateGte": "2024-01-01"
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "huayu-new-dramas",
+    "title": "新剧",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/new-dramas.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/new-dramas-bg.jpg",
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "新剧",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withOriginalLanguage": "zh|cn",
+       "withGenres": "18",
+       "voteCountGte": 3
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "热播",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "zh|cn",
+       "withGenres": "18",
+       "releaseDateGte": "2024-01-01"
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "huayu-top-movies",
+    "title": "高分电影",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/top-movies.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/top-movies-bg.jpg",
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "高分电影",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withOriginalLanguage": "zh|cn",
+       "voteCountGte": 150
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "huayu-top-dramas",
+    "title": "高分剧集",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/top-dramas.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/top-dramas-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "top-dramas",
+      "catalogName": "高分剧集",
+      "title": "高分剧集",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "top-dramas",
+      "catalogName": "高分剧集",
+      "title": "高分剧集",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-family",
+    "title": "合家欢",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/family.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/family-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "family",
+      "catalogName": "合家欢",
+      "title": "合家欢",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "family",
+      "catalogName": "合家欢",
+      "title": "合家欢",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "huayu-shaw",
+  "title": "邵氏经典",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "huayu-shaw-wuxia",
+    "title": "邵氏武侠",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/shaw-wuxia.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/shaw-wuxia-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "shaw-wuxia",
+      "catalogName": "邵氏武侠",
+      "title": "邵氏武侠",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "shaw-wuxia",
+      "catalogName": "邵氏武侠",
+      "title": "邵氏武侠",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-shaw-kungfu",
+    "title": "邵氏功夫",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/shaw-kungfu.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/shaw-kungfu-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "shaw-kungfu",
+      "catalogName": "邵氏功夫",
+      "title": "邵氏功夫",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "shaw-kungfu",
+      "catalogName": "邵氏功夫",
+      "title": "邵氏功夫",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-zhangche",
+    "title": "张彻",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/zhangche.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/zhangche-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "zhangche",
+      "catalogName": "张彻",
+      "title": "张彻",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "zhangche",
+      "catalogName": "张彻",
+      "title": "张彻",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-chuyuan",
+    "title": "楚原·古龙",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/chuyuan.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/chuyuan-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "chuyuan",
+      "catalogName": "楚原·古龙",
+      "title": "楚原·古龙",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "chuyuan",
+      "catalogName": "楚原·古龙",
+      "title": "楚原·古龙",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-liujialiang",
+    "title": "刘家良",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/liujialiang.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/liujialiang-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "liujialiang",
+      "catalogName": "刘家良",
+      "title": "刘家良",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "liujialiang",
+      "catalogName": "刘家良",
+      "title": "刘家良",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-hujinquan",
+    "title": "胡金铨",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/hujinquan.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/hujinquan-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hujinquan",
+      "catalogName": "胡金铨",
+      "title": "胡金铨",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hujinquan",
+      "catalogName": "胡金铨",
+      "title": "胡金铨",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-huangmei",
+    "title": "黄梅调",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/huangmei.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/huangmei-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "huangmei",
+      "catalogName": "黄梅调",
+      "title": "黄梅调",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "huangmei",
+      "catalogName": "黄梅调",
+      "title": "黄梅调",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-shaw-musical",
+    "title": "歌舞片",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/shaw-musical.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/shaw-musical-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "shaw-musical",
+      "catalogName": "歌舞片",
+      "title": "歌舞片",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "shaw-musical",
+      "catalogName": "歌舞片",
+      "title": "歌舞片",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "huayu-stars",
+  "title": "明星",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "huayu-star-chenglong",
+    "title": "成龙",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-chenglong.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-chenglong-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-chenglong",
+      "catalogName": "成龙",
+      "title": "成龙",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-chenglong",
+      "catalogName": "成龙",
+      "title": "成龙",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-star-zhourunfa",
+    "title": "周润发",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-zhourunfa.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-zhourunfa-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-zhourunfa",
+      "catalogName": "周润发",
+      "title": "周润发",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-zhourunfa",
+      "catalogName": "周润发",
+      "title": "周润发",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-star-zhouxingchi",
+    "title": "周星驰",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-zhouxingchi.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-zhouxingchi-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-zhouxingchi",
+      "catalogName": "周星驰",
+      "title": "周星驰",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-zhouxingchi",
+      "catalogName": "周星驰",
+      "title": "周星驰",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-star-dilong",
+    "title": "狄龙",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-dilong.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-dilong-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-dilong",
+      "catalogName": "狄龙",
+      "title": "狄龙",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-dilong",
+      "catalogName": "狄龙",
+      "title": "狄龙",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-star-wangyu",
+    "title": "王羽",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-wangyu.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-wangyu-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-wangyu",
+      "catalogName": "王羽",
+      "title": "王羽",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-wangyu",
+      "catalogName": "王羽",
+      "title": "王羽",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-star-hongjinbao",
+    "title": "洪金宝",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-hongjinbao.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-hongjinbao-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-hongjinbao",
+      "catalogName": "洪金宝",
+      "title": "洪金宝",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-hongjinbao",
+      "catalogName": "洪金宝",
+      "title": "洪金宝",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-star-lixiaolong",
+    "title": "李小龙",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-lixiaolong.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-lixiaolong-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-lixiaolong",
+      "catalogName": "李小龙",
+      "title": "李小龙",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-lixiaolong",
+      "catalogName": "李小龙",
+      "title": "李小龙",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-star-lilianjie",
+    "title": "李连杰",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-lilianjie.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-lilianjie-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-lilianjie",
+      "catalogName": "李连杰",
+      "title": "李连杰",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-lilianjie",
+      "catalogName": "李连杰",
+      "title": "李连杰",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-star-linzhengying",
+    "title": "林正英",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-linzhengying.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-linzhengying-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-linzhengying",
+      "catalogName": "林正英",
+      "title": "林正英",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-linzhengying",
+      "catalogName": "林正英",
+      "title": "林正英",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-star-xuguanwen",
+    "title": "许冠文",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-xuguanwen.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/star-xuguanwen-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-xuguanwen",
+      "catalogName": "许冠文",
+      "title": "许冠文",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "star-xuguanwen",
+      "catalogName": "许冠文",
+      "title": "许冠文",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "huayu-hk",
+  "title": "港片",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "huayu-hk-kungfucomedy",
+    "title": "功夫喜剧",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-kungfucomedy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-kungfucomedy-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-kungfucomedy",
+      "catalogName": "功夫喜剧",
+      "title": "功夫喜剧",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-kungfucomedy",
+      "catalogName": "功夫喜剧",
+      "title": "功夫喜剧",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-hk-golden",
+    "title": "港片经典",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-golden.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-golden-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-golden",
+      "catalogName": "港片经典",
+      "title": "港片经典",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-golden",
+      "catalogName": "港片经典",
+      "title": "港片经典",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-hk-kungfu",
+    "title": "功夫",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-kungfu.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-kungfu-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-kungfu",
+      "catalogName": "功夫",
+      "title": "功夫",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-kungfu",
+      "catalogName": "功夫",
+      "title": "功夫",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-hk-wuxia",
+    "title": "武侠",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-wuxia.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-wuxia-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-wuxia",
+      "catalogName": "武侠",
+      "title": "武侠",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-wuxia",
+      "catalogName": "武侠",
+      "title": "武侠",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-hk-comedy",
+    "title": "喜剧",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-comedy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-comedy-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-comedy",
+      "catalogName": "喜剧",
+      "title": "喜剧",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-comedy",
+      "catalogName": "喜剧",
+      "title": "喜剧",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-hk-cops",
+    "title": "警匪",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-cops.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-cops-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-cops",
+      "catalogName": "警匪",
+      "title": "警匪",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-cops",
+      "catalogName": "警匪",
+      "title": "警匪",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-hk-gamble",
+    "title": "赌片",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-gamble.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/hk-gamble-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-gamble",
+      "catalogName": "赌片",
+      "title": "赌片",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "hk-gamble",
+      "catalogName": "赌片",
+      "title": "赌片",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-ghosts",
+    "title": "灵异",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/ghosts.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/ghosts-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "ghosts",
+      "catalogName": "灵异",
+      "title": "灵异",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "ghosts",
+      "catalogName": "灵异",
+      "title": "灵异",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-myth-movies",
+    "title": "神话",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/myth-movies.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/myth-movies-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "myth-movies",
+      "catalogName": "神话",
+      "title": "神话",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "myth-movies",
+      "catalogName": "神话",
+      "title": "神话",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "huayu-tv",
+  "title": "剧集",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "huayu-tv-judge",
+    "title": "青天神探",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-judge.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-judge-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-judge-tv",
+      "catalogName": "青天神探 剧集",
+      "title": "青天神探 剧集",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "tv-judge-film",
+      "catalogName": "青天神探 电影",
+      "title": "青天神探 电影",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-judge-tv",
+      "catalogName": "青天神探 剧集",
+      "title": "青天神探 剧集",
+      "genre": null
+     },
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "tv-judge-film",
+      "catalogName": "青天神探 电影",
+      "title": "青天神探 电影",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-history",
+    "title": "历史",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-history.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-history-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-history",
+      "catalogName": "历史",
+      "title": "历史",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-history",
+      "catalogName": "历史",
+      "title": "历史",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-myth",
+    "title": "神话剧",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-myth.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-myth-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-myth",
+      "catalogName": "神话剧",
+      "title": "神话剧",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-myth",
+      "catalogName": "神话剧",
+      "title": "神话剧",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-hk",
+    "title": "港剧",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-hk.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-hk-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-hk",
+      "catalogName": "港剧",
+      "title": "港剧",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-hk",
+      "catalogName": "港剧",
+      "title": "港剧",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-jinyong",
+    "title": "金庸武侠",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-jinyong.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-jinyong-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-jinyong",
+      "catalogName": "金庸武侠",
+      "title": "金庸武侠",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-jinyong",
+      "catalogName": "金庸武侠",
+      "title": "金庸武侠",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-palace",
+    "title": "宫廷",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-palace.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-palace-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-palace",
+      "catalogName": "宫廷",
+      "title": "宫廷",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-palace",
+      "catalogName": "宫廷",
+      "title": "宫廷",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-singapore",
+    "title": "本地剧",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-singapore.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-singapore-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-singapore",
+      "catalogName": "本地剧",
+      "title": "本地剧",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-singapore",
+      "catalogName": "本地剧",
+      "title": "本地剧",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-taiwan",
+    "title": "台剧",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-taiwan.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-taiwan-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-taiwan",
+      "catalogName": "台剧",
+      "title": "台剧",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-taiwan",
+      "catalogName": "台剧",
+      "title": "台剧",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-korean",
+    "title": "韩剧",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-korean.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-korean-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-korean",
+      "catalogName": "韩剧",
+      "title": "韩剧",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-korean",
+      "catalogName": "韩剧",
+      "title": "韩剧",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-crime",
+    "title": "悬疑",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-crime.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-crime-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-crime",
+      "catalogName": "悬疑",
+      "title": "悬疑",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-crime",
+      "catalogName": "悬疑",
+      "title": "悬疑",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-modern",
+    "title": "都市",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-modern.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-modern-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-modern",
+      "catalogName": "都市",
+      "title": "都市",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-modern",
+      "catalogName": "都市",
+      "title": "都市",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "huayu-lang",
+  "title": "方言",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "huayu-lang-cantonese",
+    "title": "粤语",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/lang-cantonese.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/lang-cantonese-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "lang-cantonese",
+      "catalogName": "粤语",
+      "title": "粤语",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "lang-cantonese",
+      "catalogName": "粤语",
+      "title": "粤语",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-lang-hokkien",
+    "title": "闽南语",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/lang-hokkien.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/lang-hokkien-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "lang-hokkien-film",
+      "catalogName": "闽南语 电影",
+      "title": "闽南语 电影",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "lang-hokkien-tv",
+      "catalogName": "闽南语 剧集",
+      "title": "闽南语 剧集",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "lang-hokkien-film",
+      "catalogName": "闽南语 电影",
+      "title": "闽南语 电影",
+      "genre": null
+     },
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "lang-hokkien-tv",
+      "catalogName": "闽南语 剧集",
+      "title": "闽南语 剧集",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-lang-mandarin",
+    "title": "国语",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/lang-mandarin.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/lang-mandarin-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "lang-mandarin",
+      "catalogName": "国语",
+      "title": "国语",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "lang-mandarin",
+      "catalogName": "国语",
+      "title": "国语",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-lang-sgmy",
+    "title": "新马",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/lang-sgmy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/lang-sgmy-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "lang-sgmy",
+      "catalogName": "新马",
+      "title": "新马",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "lang-sgmy",
+      "catalogName": "新马",
+      "title": "新马",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "huayu-era",
+  "title": "年代回忆",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "huayu-era-60",
+    "title": "六十年代",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-60.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-60-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-60",
+      "catalogName": "六十年代",
+      "title": "六十年代",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-60",
+      "catalogName": "六十年代",
+      "title": "六十年代",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-era-70",
+    "title": "七十年代",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-70.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-70-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-70",
+      "catalogName": "七十年代",
+      "title": "七十年代",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-70",
+      "catalogName": "七十年代",
+      "title": "七十年代",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-era-80",
+    "title": "八十年代",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-80.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-80-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-80",
+      "catalogName": "八十年代",
+      "title": "八十年代",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-80",
+      "catalogName": "八十年代",
+      "title": "八十年代",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-era-90",
+    "title": "九十年代",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-90.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-90-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-90",
+      "catalogName": "九十年代",
+      "title": "九十年代",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-90",
+      "catalogName": "九十年代",
+      "title": "九十年代",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-era-00",
+    "title": "千禧年代",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-00.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/era-00-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-00",
+      "catalogName": "千禧年代",
+      "title": "千禧年代",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "era-00",
+      "catalogName": "千禧年代",
+      "title": "千禧年代",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ }
+]

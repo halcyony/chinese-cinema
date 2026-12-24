@@ -1,0 +1,375 @@
+{
+ "id": "org.huayu.cinema",
+ "version": "1.0.0",
+ "name": "华语影院",
+ "description": "Hand-picked Chinese, Cantonese and Hokkien films and dramas. Metadata and posters: TMDB and TheTVDB.",
+ "types": [
+  "movie",
+  "series"
+ ],
+ "resources": [
+  "catalog"
+ ],
+ "idPrefixes": [
+  "tmdb:"
+ ],
+ "catalogs": [
+  {
+   "type": "series",
+   "id": "top-dramas",
+   "name": "高分剧集",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "family",
+   "name": "合家欢",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "shaw-wuxia",
+   "name": "邵氏武侠",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "shaw-kungfu",
+   "name": "邵氏功夫",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "zhangche",
+   "name": "张彻",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "chuyuan",
+   "name": "楚原·古龙",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "liujialiang",
+   "name": "刘家良",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "hujinquan",
+   "name": "胡金铨",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "huangmei",
+   "name": "黄梅调",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "shaw-musical",
+   "name": "歌舞片",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-chenglong",
+   "name": "成龙",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-zhourunfa",
+   "name": "周润发",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-zhouxingchi",
+   "name": "周星驰",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-dilong",
+   "name": "狄龙",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-wangyu",
+   "name": "王羽",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-hongjinbao",
+   "name": "洪金宝",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-lixiaolong",
+   "name": "李小龙",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-lilianjie",
+   "name": "李连杰",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-linzhengying",
+   "name": "林正英",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "star-xuguanwen",
+   "name": "许冠文",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "hk-kungfucomedy",
+   "name": "功夫喜剧",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "hk-golden",
+   "name": "港片经典",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "hk-kungfu",
+   "name": "功夫",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "hk-wuxia",
+   "name": "武侠",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "hk-comedy",
+   "name": "喜剧",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "hk-cops",
+   "name": "警匪",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "hk-gamble",
+   "name": "赌片",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "ghosts",
+   "name": "灵异",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "myth-movies",
+   "name": "神话",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-judge-tv",
+   "name": "青天神探 剧集",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "tv-judge-film",
+   "name": "青天神探 电影",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-history",
+   "name": "历史",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-myth",
+   "name": "神话剧",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-hk",
+   "name": "港剧",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-jinyong",
+   "name": "金庸武侠",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-palace",
+   "name": "宫廷",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-singapore",
+   "name": "本地剧",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-taiwan",
+   "name": "台剧",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-korean",
+   "name": "韩剧",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-crime",
+   "name": "悬疑",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-modern",
+   "name": "都市",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "lang-cantonese",
+   "name": "粤语",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "lang-hokkien-film",
+   "name": "闽南语 电影",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "lang-hokkien-tv",
+   "name": "闽南语 剧集",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "lang-mandarin",
+   "name": "国语",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "lang-sgmy",
+   "name": "新马",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "era-60",
+   "name": "六十年代",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "era-70",
+   "name": "七十年代",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "era-80",
+   "name": "八十年代",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "era-90",
+   "name": "九十年代",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "era-00",
+   "name": "千禧年代",
+   "showInHome": false,
+   "extra": []
+  }
+ ]
+}
