@@ -57,11 +57,13 @@ os.makedirs(OUT+'/addon/meta/series'); os.makedirs(OUT+'/addon/stream/series')
 for y in YT:
     th=lambda v:f'https://i.ytimg.com/vi/{v}/hqdefault.jpg'
     m=item('s',str(y['tmdb'])); m.update(releaseInfo=y['year'],description=y['about'],genres=y['genres'],cast=y['cast'],country=y['country'],background=BASE+'/tiles/tv-judge-bg.jpg' if y.get('bg') is None else y['bg'])
-    m['videos']=[{'id':f"{y['id']}:1:{n}",'title':t,'name':t,'season':1,'episode':n,'number':n,'thumbnail':th(v),'runtime':f'{mins} min'} for n,(v,t,mins) in enumerate(y['episodes'],1)]
-    J({'meta':m},f"{OUT}/addon/meta/series/{y['id']}.json")
+    m['videos']=[]
     for n,(v,t,mins) in enumerate(y['episodes'],1):
-        h={'bingeGroup':y['id']}
-        J({'streams':[{'name':'YouTube','title':f"{t}\n{y['channel']}",'description':f"{t}\n{y['channel']}",'ytId':v,'behaviorHints':h},{'name':'YouTube 应用','title':'在 YouTube 应用中打开','description':'在 YouTube 应用中打开','externalUrl':'https://www.youtube.com/watch?v='+v}]},f"{OUT}/addon/stream/series/{y['id']}:1:{n}.json")
+        st=[{'name':'YouTube','title':f"{t}\n{y['channel']}",'description':f"{t}\n{y['channel']}",'ytId':v,'behaviorHints':{'bingeGroup':y['id']}},{'name':'YouTube 应用','title':'在 YouTube 应用中打开','description':'在 YouTube 应用中打开','externalUrl':'https://www.youtube.com/watch?v='+v}]
+        # the play data is also in the details page, so a new show plays before Nuvio has re-read the manifest
+        m['videos'].append({'id':f"{y['id']}:1:{n}",'title':t,'name':t,'season':1,'episode':n,'number':n,'thumbnail':th(v),'runtime':f'{mins} min','streams':st})
+        J({'streams':st},f"{OUT}/addon/stream/series/{y['id']}:1:{n}.json")
+    J({'meta':m},f"{OUT}/addon/meta/series/{y['id']}.json")
 own=[{'name':r,'types':['series'],'idPrefixes':['huayu-']} for r in ('meta','stream')]
 json.dump({'id':AID,'version':'1.1.0','name':ANAME,'description':'Hand-picked Chinese, Cantonese and Hokkien films and dramas. Some dramas play from official YouTube channels. Metadata and posters: TMDB and TheTVDB.','types':['movie','series'],'resources':['catalog']+own,'idPrefixes':['tmdb:','huayu-'],'catalogs':cats},open(OUT+'/addon/manifest.json','w'),ensure_ascii=False,indent=1)
 json.dump(cols,open(OUT+'/collections.json','w'),ensure_ascii=False,indent=1)
