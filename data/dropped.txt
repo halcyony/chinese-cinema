@@ -1,0 +1,154 @@
+# Dramas taken off the lists on 24 Dec 2026 because episode 1 had no source in two searches.
+# TMDB id | title | year | lists it was on
+40105 | 夜市人生 | 2009 | lang-hokkien
+19530 | 霹雳布袋戏 | 1988 | lang-hokkien
+109777 | 万水千山总是情 | 1982 | tv-hk
+81393 | 千王之王 | 1980 | tv-hk
+101335 | 苏乞儿 | 1982 | tv-hk
+8364 | 鹿鼎记 | 1984 | tv-hk, tv-jinyong
+31916 | 倚天屠龙记 | 1986 | tv-hk, tv-jinyong
+31939 | 笑傲江湖 | 1984 | tv-hk, tv-jinyong
+88076 | 流氓大亨 | 1986 | tv-hk
+94864 | 雪山飞狐 | 1985 | tv-hk, tv-jinyong
+33952 | 杨家将 | 1985 | tv-hk
+9140 | 新扎师兄 | 1984 | tv-hk
+52110 | 他来自江湖 | 1989 | tv-hk
+35238 | 盖世豪侠 | 1989 | tv-hk
+33568 | 绝代双骄 | 1988 | tv-hk, tv-jinyong
+98326 | 我本善良 | 1990 | tv-hk
+71971 | 刑事侦缉档案 | 1995 | tv-hk, tv-crime
+16964 | 壹号皇庭 | 1992 | tv-hk
+72819 | 天龙八部 | 1997 | tv-hk, tv-jinyong
+92267 | 鉴证实录 | 1997 | tv-hk, tv-crime
+45331 | 难兄难弟 | 1997 | tv-hk
+42161 | 天地豪情 | 1998 | tv-hk
+8057 | 状王宋世杰 | 1997 | tv-hk, tv-judge
+87641 | 天地男儿 | 1996 | tv-hk
+8919 | 洗冤录 | 1999 | tv-hk, tv-judge
+1358 | 创世纪 | 1999 | tv-hk, top-dramas
+98706 | 金玉满堂 | 1999 | tv-hk, tv-palace
+109423 | 骗中传奇 | 1999 | tv-hk
+6262 | 男亲女爱 | 2000 | tv-hk
+6154 | 冲上云霄 | 2003 | tv-hk
+7828 | 九五至尊 | 2003 | tv-hk
+5640 | 溏心风暴 | 2007 | tv-hk, tv-modern
+5072 | 赌场风云 | 2006 | tv-hk
+33667 | 巾帼枭雄之义海豪情 | 2010 | tv-hk
+35333 | 天与地 | 2011 | tv-hk, top-dramas
+107915 | 碧血剑 | 1985 | tv-jinyong
+31985 | 笑傲江湖 | 1996 | tv-jinyong
+80935 | 射雕英雄传 | 1994 | tv-jinyong
+97202 | 雪山飞狐 | 1999 | tv-jinyong
+9335 | 神雕侠侣 | 1998 | tv-jinyong, tv-singapore
+32033 | 笑傲江湖 | 2000 | tv-jinyong, tv-singapore
+32857 | 侠客行 | 1989 | tv-jinyong
+32047 | 笑傲江湖 | 2000 | tv-jinyong
+30689 | 笑傲江湖 | 2001 | tv-jinyong
+129962 | 射雕英雄传 | 1988 | tv-jinyong
+110040 | 倚天屠龙记 | 1978 | tv-jinyong
+17433 | 鹿鼎记 | 2008 | tv-jinyong
+32008 | 倚天屠龙记 | 2009 | tv-jinyong
+32034 | 书剑恩仇录 | 2009 | tv-jinyong
+94068 | 碧血剑 | 2000 | tv-jinyong
+6685 | 大唐双龙传 | 2004 | tv-jinyong
+73026 | 苍穹之昴 | 2010 | tv-palace
+16209 | 宫心计 | 2009 | tv-palace
+80199 | 宫心计2深宫计 | 2018 | tv-palace
+88635 | 帝女花 | 2003 | tv-palace
+87673 | 大内群英 | 1980 | tv-palace
+112038 | 大内群英续集 | 1980 | tv-palace
+109066 | 满清十三皇朝 | 1987 | tv-palace
+109087 | 满清十三皇朝2 | 1988 | tv-palace
+34254 | 孝庄秘史 | 2002 | tv-palace
+95457 | 尚食 | 2022 | tv-palace
+31868 | 公主嫁到 | 2010 | tv-palace
+110985 | 大清后宫 | 2006 | tv-palace
+108222 | 杨贵妃 | 2000 | tv-palace
+44811 | 金枝欲孽2 | 2013 | tv-palace
+88389 | 食为奴 | 2014 | tv-palace
+81416 | 戏说乾隆 | 1991 | tv-palace, tv-taiwan
+78132 | 水浒传 | 1998 | tv-history, top-dramas
+87875 | 汉武大帝 | 2005 | tv-history, top-dramas
+78989 | 贞观之治 | 2006 | tv-history, top-dramas
+76083 | 宰相刘罗锅 | 1996 | tv-history
+78199 | 铁齿铜牙纪晓岚 | 2001 | tv-history
+91066 | 康熙微服私访记 | 1997 | tv-history
+49203 | 大宅门 | 2001 | tv-history, top-dramas
+66498 | 走向共和 | 2003 | tv-history, top-dramas
+25744 | 成吉思汗 | 2004 | tv-history
+79277 | 闯关东 | 2008 | tv-history, top-dramas
+127985 | 武则天秘史 | 2011 | tv-history
+7191 | 红楼梦 | 1987 | tv-history, top-dramas
+107682 | 隋唐演义 | 2013 | tv-history
+32154 | 楚汉骄雄 | 2004 | tv-history
+32302 | 太平天国 | 1988 | tv-history
+68301 | 新白娘子传奇 | 1992 | tv-myth, tv-taiwan
+114914 | 八仙全传 | 2008 | tv-myth, tv-singapore
+66794 | 春光灿烂猪八戒 | 2000 | tv-myth
+95381 | 宝莲灯 | 2005 | tv-myth
+131076 | 活佛济公 | 1996 | tv-myth, tv-singapore
+21058 | 齐天大圣孙悟空 | 2002 | tv-myth
+85672 | 西游记 | 1999 | tv-myth
+86281 | 镜花缘传奇 | 1999 | tv-myth
+96511 | 天师钟馗 | 1994 | tv-myth
+122697 | 聊斋新编 | 2015 | tv-myth
+48361 | 聊斋志异 | 2005 | tv-myth
+56979 | 倩女幽魂 | 2003 | tv-myth
+107806 | 天地传说之宝莲灯 | 2001 | tv-myth
+86282 | 天地传说之鱼美人 | 2000 | tv-myth
+34627 | 天外飞仙 | 2006 | tv-myth
+108081 | 雨神黄大仙 | 1986 | tv-myth
+91064 | 蜀山奇侠之仙侣奇缘 | 1991 | tv-myth
+41907 | 聊斋奇女子 | 2007 | tv-myth
+100192 | 封神榜之武王伐纣 | 2009 | tv-myth
+52453 | 少年包青天 | 2000 | tv-judge
+82186 | 大宋提刑官 | 2005 | tv-judge, top-dramas
+3017 | 施公奇案 | 2006 | tv-judge
+7641 | 施公奇案II | 2010 | tv-judge
+44537 | 七侠五义人间道 | 2012 | tv-judge
+262609 | 新七侠五义 | 1994 | tv-judge
+91657 | 大宋少年志 | 2019 | tv-judge
+107100 | 青青河边草 | 1992 | tv-taiwan
+230106 | 雪珂 | 1990 | tv-taiwan
+114568 | 烟雨濛濛 | 1986 | tv-taiwan
+4308 | 情深深雨濛濛 | 2001 | tv-taiwan
+21540 | 老房有喜 | 1999 | tv-taiwan
+15242 | 恶作剧之吻 | 2005 | tv-taiwan
+6363 | 王子变青蛙 | 2005 | tv-taiwan
+80875 | 薰衣草 | 2001 | tv-taiwan
+20164 | 白色巨塔 | 2006 | tv-taiwan
+70432 | 一把青 | 2015 | tv-taiwan
+157190 | 家有仙妻2 | 1999 | tv-taiwan
+82569 | 人间四月天 | 2000 | tv-taiwan
+97849 | 橘子红了 | 2001 | tv-taiwan
+98651 | 征服 | 2003 | tv-crime
+99852 | 重案六组 | 2001 | tv-crime
+41464 | 隔世追凶 | 2004 | tv-crime
+38180 | 法证先锋3 | 2011 | tv-crime
+137600 | 法证先锋5 | 2022 | tv-crime
+66370 | 欢乐颂 | 2016 | tv-modern
+79278 | 父母爱情 | 2014 | tv-modern, top-dramas
+78510 | 蜗居 | 2009 | tv-modern
+89486 | 奋斗 | 2007 | tv-modern
+16941 | 我爱我家 | 1993 | tv-modern
+62032 | 天道 | 2008 | tv-modern
+34917 | 潮州家族 | 1995 | tv-singapore
+6583 | 双天至尊 | 1993 | tv-singapore
+15381 | 和平的代价 | 1997 | tv-singapore
+110668 | 信约：唐山到南洋 | 2013 | tv-singapore
+235099 | 金色大道 | 2023 | tv-singapore
+118105 | 过江新娘 | 2021 | tv-singapore
+133426 | 豆腐街 | 1996 | tv-singapore
+15474 | 金枕头 | 1995 | tv-singapore
+125548 | 爱在女儿乡 | 1992 | tv-singapore
+15591 | 孩有明天 | 2003 | tv-singapore
+17373 | 九层糕 | 2002 | tv-singapore
+6505 | 百万宝 | 2006 | tv-singapore
+282363 | 人生酱美味 | 2025 | tv-singapore
+125249 | 味之道 | 2020 | tv-singapore
+39681 | 警徽天职 | 2011 | tv-singapore
+42222 | 破天网 | 2010 | tv-singapore
+18874 | 双子星 | 2009 | tv-singapore
+158031 | 多年后的全家福 | 2022 | tv-singapore
+93001 | 商道 | 2001 | tv-korean
+18335 | 士兵突击 | 2006 | top-dramas
