@@ -16,7 +16,7 @@ let done = {}; try { done = JSON.parse(readFileSync(out, 'utf8')).done || {}; } 
 const save = (state) => { writeFileSync(out + '.tmp', JSON.stringify({ state, at: new Date().toISOString(), done })); renameSync(out + '.tmp', out); };
 
 const mf = await get(SITE + '/manifest.json'), all = new Map();
-for (const c of mf.catalogs) for (const m of (await get(`${SITE}/catalog/${c.type}/${c.id}.json`)).metas) { const k = c.type + ' ' + m.id; if (!all.has(k)) all.set(k, { type: c.type, id: m.id, name: m.name, year: m.releaseInfo }); }
+for (const c of mf.catalogs) for (const m of (await get(`${SITE}/catalog/${c.type}/${c.id}.json`)).metas) { const k = c.type + ' ' + m.id; if (m.id.startsWith('tmdb:') && !all.has(k)) all.set(k, { type: c.type, id: m.id, name: m.name, year: m.releaseInfo }); }
 const series = [...all.values()].filter((x) => x.type === 'series'), movies = [...all.values()].filter((x) => x.type === 'movie');
 // a fixed pseudo-random order, so a restart picks the same films
 let seed = 20261224; const rnd = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;

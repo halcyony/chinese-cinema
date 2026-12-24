@@ -6,11 +6,14 @@ picks=collections.OrderedDict()
 for l in open('picks.txt'):
     p=l.split(); picks.setdefault(p[0],[]).append((p[1],p[2:]))
 # dramas that play from an official YouTube channel get their own id, details page and play data
-YT=json.load(open('youtube.json')); ytid={str(y['tmdb']):y['id'] for y in YT}
+YT=json.load(open('youtube.json')); ytid={str(y['tmdb']) if y['tmdb'] else y['id']:y['id'] for y in YT}
+for y in YT:
+    if not y['tmdb']: db['t'+y['id']]=[y['name'],y['year'],y['poster'],'8']
 def item(k,x):
     t,y,po,_=db[('m' if k=='m' else 't')+x]
     d={'id':ytid[x] if k=='s' and x in ytid else 'tmdb:'+x,'type':'movie' if k=='m' else 'series','name':t.replace('\u200e','').strip()}
-    if po: d['poster']=('https://artworks.thetvdb.com/banners/'+po[2:]+'.jpg') if po.startswith('T:') else f'https://image.tmdb.org/t/p/w500/{po}.jpg'
+    if po and po.startswith('L:'): d['poster']=BASE+'/'+po[2:]
+    elif po: d['poster']=('https://artworks.thetvdb.com/banners/'+po[2:]+'.jpg') if po.startswith('T:') else f'https://image.tmdb.org/t/p/w500/{po}.jpg'
     d['posterShape']='poster'
     if y: d['releaseInfo']=y
     return d
@@ -56,13 +59,16 @@ J=lambda o,f: json.dump(o,open(f,'w'),ensure_ascii=False,separators=(',',':'))
 os.makedirs(OUT+'/addon/meta/series'); os.makedirs(OUT+'/addon/stream/series')
 for y in YT:
     th=lambda v:f'https://i.ytimg.com/vi/{v}/hqdefault.jpg'
-    m=item('s',str(y['tmdb'])); m.update(releaseInfo=y['year'],description=y['about'],genres=y['genres'],cast=y['cast'],country=y['country'],background=BASE+'/tiles/tv-judge-bg.jpg' if y.get('bg') is None else y['bg'])
+    m=item('s',str(y['tmdb']) if y['tmdb'] else y['id'])
+    m.update(releaseInfo=y['year'],description=y['about'],cast=y['cast'],background=y.get('bg') or BASE+'/tiles/'+next((t for t in list(picks) if any(str(y['tmdb'] or y['id']) in ids for k,ids in picks[t] if k=='s')),'tv-hk')+'-bg.jpg')
     m['videos']=[]
-    for n,(v,t,mins) in enumerate(y['episodes'],1):
-        st=[{'name':'YouTube','title':f"{t}\n{y['channel']}",'description':f"{t}\n{y['channel']}",'ytId':v,'behaviorHints':{'bingeGroup':y['id']}},{'name':'YouTube 应用','title':'在 YouTube 应用中打开','description':'在 YouTube 应用中打开','externalUrl':'https://www.youtube.com/watch?v='+v}]
-        # the play data is also in the details page, so a new show plays before Nuvio has re-read the manifest
-        m['videos'].append({'id':f"{y['id']}:1:{n}",'title':t,'name':t,'season':1,'episode':n,'number':n,'thumbnail':th(v),'runtime':f'{mins} min','streams':st})
-        J({'streams':st},f"{OUT}/addon/stream/series/{y['id']}:1:{n}.json")
+    for se,eps in y['seasons'].items():
+        for n,e in enumerate(eps,1):
+            v,mins=e[:2]; t=e[2] if len(e)>2 else f'第{n}集'; i=f"{y['id']}:{se}:{n}"
+            st=[{'name':'YouTube '+y['lang'],'title':f"{t}\n{y['channel']}",'ytId':v,'behaviorHints':{'bingeGroup':y['id']}},{'name':'YouTube 应用','title':'在 YouTube 应用中打开','externalUrl':'https://www.youtube.com/watch?v='+v}]
+            # the play data is also in the details page, so a new show plays before Nuvio has re-read the manifest
+            m['videos'].append({'id':i,'title':t,'season':int(se),'episode':n,'thumbnail':th(v),'runtime':f'{mins} min','streams':st})
+            J({'streams':st},f"{OUT}/addon/stream/series/{i}.json")
     J({'meta':m},f"{OUT}/addon/meta/series/{y['id']}.json")
 own=[{'name':r,'types':['series'],'idPrefixes':['huayu-']} for r in ('meta','stream')]
 json.dump({'id':AID,'version':'1.1.0','name':ANAME,'description':'Hand-picked Chinese, Cantonese and Hokkien films and dramas. Some dramas play from official YouTube channels. Metadata and posters: TMDB and TheTVDB.','types':['movie','series'],'resources':['catalog']+own,'idPrefixes':['tmdb:','huayu-'],'catalogs':cats},open(OUT+'/addon/manifest.json','w'),ensure_ascii=False,indent=1)
