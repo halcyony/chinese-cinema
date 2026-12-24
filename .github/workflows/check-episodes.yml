@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check
-        run: node tools/check-episodes.mjs
+        run: node tools/probe.mjs
       - name: Save the result
         if: always()
         run: |
