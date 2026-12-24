@@ -11,7 +11,7 @@
 
 - YouTube shows (`data/youtube.json`): 98 dramas, 5,368 episodes, that a channel offers in full on YouTube. Each gets its own id (`huayu-...`), a details page and one play file per episode. Nuvio plays them itself (YouTube ids are supported from TV app 1.1.0); a second source opens the YouTube app. 包青天 (1993) was tested on the TV and on the desktop app on 24 Dec 2026.
 - How the 98 were chosen (24 Dec 2026): full playlists on the channels of TVB, ATV, Mediacorp, CTS, CTV, FTV, GTV, CCTV, China Zone, KUKAN, GC and a few other drama channels. The cast or year in the video titles was compared with the drama, and every episode number from 1 to the end had to be there. One or two videos per channel were checked as playable in Singapore; the rest were not opened. Cantonese was preferred where a full Cantonese playlist existed.
-- Cantonese or Mandarin is shown in the source name and the description. A video can be taken down at any time; nothing checks for that yet.
+- Cantonese or Mandarin is shown in the source name and the description. A video can be taken down at any time: the workflow `Check YouTube episodes` runs `tools/check-episodes.mjs` every Sunday (13:43 Singapore) and writes `data/episode-check.json`. A Claude scheduled task reads that file on Sunday evening and tells the owner only when something is lost or the check itself failed. It cannot see a video that is blocked in Singapore only.
 
 ## Change something
 1. Edit `data/picks.txt` (tile id, `m` or `s`, TMDB ids in order) and, for new titles, `data/dbx.json` (title, year, poster).
@@ -27,6 +27,5 @@
 ## Next
 - 62 dramas have no usenet source and were not found in full on the channels above. 神探狄仁杰 part 1 is only on personal channels. 人生酱美味 (2025) lacks episode 8.
 - Films: 642 have not been checked for sources. About 1 in 15 probably has none.
-- A regular check for videos that were taken down.
 - This add-on must stay below the main details add-on in Nuvio's add-on list: Nuvio uses the first one that offers details for some screens.
 - YouTube refuses searches after about 110 in a few minutes. Reading channel playlists slowly works.

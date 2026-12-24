@@ -1,0 +1,111 @@
+// Weekly check: is every YouTube episode in the add-on still there?
+//
+//   node tools/check-episodes.mjs            writes data/episode-check.json
+//   node tools/check-episodes.mjs --dry      prints the summary, writes nothing
+//
+// Asks YouTube's public "oembed" address about each video. No key, no sign-in.
+//   200        still there
+//   400 / 404  removed
+//   401 / 403  private, or the owner switched embedding off. The first run
+//              remembers the ones that were already like this (`embedOff`);
+//              a video that becomes like this later counts as lost.
+// A video only counts as lost after a second look a little later.
+// If too many answers are missing, the old result is kept and `problem` says so,
+// because that means YouTube refused the check, not that the episodes are gone.
+//
+// Not covered: a video that is blocked in Singapore only.
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+
+const DRY = process.argv.includes('--dry');
+const OEMBED = process.env.OEMBED_URL || 'https://www.youtube.com/oembed';
+const WAIT = Number(process.env.CHECK_WAIT_MS ?? 20000);
+const AT_ONCE = 4;
+const OUT = process.env.CHECK_OUT || 'data/episode-check.json';
+const SRC = process.env.CHECK_SRC || 'data/youtube.json';
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+const episodes = [];
+for (const show of JSON.parse(readFileSync(SRC, 'utf8'))) {
+  for (const [season, list] of Object.entries(show.seasons)) {
+    list.forEach(([id], i) =>
+      episodes.push({ id, show: show.id, name: show.name, channel: show.channel, season: Number(season), episode: i + 1 })
+    );
+  }
+}
+const before = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : null;
+const knownEmbedOff = new Set(before?.embedOff ?? []);
+
+async function ask(id) {
+  const url = `${OEMBED}?format=json&url=${encodeURIComponent('https://www.youtube.com/watch?v=' + id)}`;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    try {
+      const r = await fetch(url, { signal: AbortSignal.timeout(15000) });
+      await r.arrayBuffer();
+      if ([200, 400, 401, 403, 404].includes(r.status)) return r.status;
+    } catch {}
+    await sleep(Math.min(WAIT, 2000 * 2 ** attempt));
+  }
+  return 0; // no usable answer
+}
+
+async function askAll(ids) {
+  const answers = new Map();
+  const queue = [...ids];
+  await Promise.all(
+    Array.from({ length: AT_ONCE }, async () => {
+      while (queue.length) {
+        const id = queue.shift();
+        answers.set(id, await ask(id));
+      }
+    })
+  );
+  return answers;
+}
+
+const ids = [...new Set(episodes.map((e) => e.id))];
+const first = await askAll(ids);
+const suspects = ids.filter((id) => first.get(id) !== 200);
+if (suspects.length) await sleep(WAIT);
+const second = suspects.length ? await askAll(suspects) : new Map();
+const answer = (id) => (first.get(id) === 200 ? 200 : second.get(id));
+
+const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10); // Singapore date
+const noAnswer = ids.filter((id) => answer(id) === 0);
+const closed = ids.filter((id) => [401, 403].includes(answer(id)));
+const removed = ids.filter((id) => [400, 404].includes(answer(id)));
+
+let result;
+const tooMany = (n) => n > Math.max(20, ids.length * 0.1);
+// On the first run many closed videos can be normal, later a jump means trouble.
+const newlyClosed = before ? closed.filter((id) => !knownEmbedOff.has(id)) : [];
+const fine = ids.filter((id) => answer(id) === 200).length;
+if (fine < ids.length / 2 || tooMany(noAnswer.length) || tooMany(newlyClosed.length) || tooMany(removed.length)) {
+  result = {
+    ...(before ?? { embedOff: [], lost: [] }),
+    tried: today,
+    problem: `YouTube probably refused the check: ${fine} fine, ${noAnswer.length} without an answer, ${newlyClosed.length} newly closed, ${removed.length} removed, of ${ids.length}`,
+  };
+} else {
+  const lostIds = new Set([...removed, ...newlyClosed]);
+  const since = new Map((before?.lost ?? []).map((l) => [l.id, l.since]));
+  result = {
+    checked: today,
+    tried: today,
+    problem: null,
+    episodes: episodes.length,
+    noAnswer: noAnswer.length,
+    embedOff: closed.filter((id) => !lostIds.has(id)),
+    lost: episodes
+      .filter((e) => lostIds.has(e.id))
+      .map((e) => ({ ...e, why: removed.includes(e.id) ? 'removed' : 'private or closed', since: since.get(e.id) ?? today })),
+  };
+}
+
+const byShow = {};
+for (const l of result.lost) (byShow[`${l.name} (${l.channel})`] ??= []).push(`S${l.season}E${l.episode}`);
+console.log(`${ids.length} videos: ${fine} fine, ${closed.length} closed, ${removed.length} removed, ${noAnswer.length} no answer`);
+if (result.problem) console.log('PROBLEM', result.problem);
+for (const [show, list] of Object.entries(byShow)) console.log(`LOST ${show}: ${list.length} (${list.slice(0, 12).join(' ')})`);
+if (!DRY) writeFileSync(OUT, JSON.stringify(result, null, 1) + '\n');
+if (result.problem) process.exitCode = 1;
