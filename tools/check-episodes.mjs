@@ -13,7 +13,7 @@
 // If too many answers are missing, the old result is kept and `problem` says so,
 // because that means YouTube refused the check, not that the episodes are gone.
 //
-// Videos that are still there get a second question, to YouTube's "player" address:
+// The first, middle and last episode of each show get a second question, to YouTube's "player" address:
 //   locked for paying channel members, or not available in Singapore = also lost.
 //   (It refuses to play anything for a server, but it still says these two things.)
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -96,10 +96,17 @@ if (suspects.length) await sleep(WAIT);
 const second = suspects.length ? await askAll(suspects) : new Map();
 const answer = (id) => (first.get(id) === 200 ? 200 : second.get(id));
 
-const present = ids.filter((id) => [200, 401, 403].includes(answer(id)));
-const lock = await askAll(present, askLock);
-const lockUnknown = present.filter((id) => lock.get(id) === null).length;
-const locked = present.filter((id) => lock.get(id));
+// Locks: the first, middle and last episode of every show, because YouTube slows down after a
+// few hundred of these questions. One locked episode = ask about the whole show.
+const present = new Set(ids.filter((id) => [200, 401, 403].includes(answer(id))));
+const byId = new Map();
+for (const e of episodes) if (present.has(e.id)) byId.set(e.show, [...(byId.get(e.show) ?? []), e.id]);
+const samples = [...byId.values()].flatMap((l) => [...new Set([l[0], l[l.length >> 1], l[l.length - 1]])]);
+const lock = await askAll(samples, askLock);
+const lockUnknown = samples.filter((id) => lock.get(id) === null).length;
+const more = [...byId.values()].filter((l) => l.some((id) => lock.get(id))).flat().filter((id) => !lock.has(id));
+for (const [id, a] of await askAll(more, askLock)) lock.set(id, a);
+const locked = [...lock.keys()].filter((id) => lock.get(id));
 
 const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10); // Singapore date
 const noAnswer = ids.filter((id) => answer(id) === 0);
@@ -111,11 +118,11 @@ const tooMany = (n) => n > Math.max(20, ids.length * 0.1);
 // On the first run many closed videos can be normal, later a jump means trouble.
 const newlyClosed = before ? closed.filter((id) => !knownEmbedOff.has(id)) : [];
 const fine = ids.filter((id) => answer(id) === 200).length;
-if (fine < ids.length / 2 || tooMany(noAnswer.length) || tooMany(newlyClosed.length) || tooMany(removed.length) || tooMany(lockUnknown)) {
+if (fine < ids.length / 2 || tooMany(noAnswer.length) || tooMany(newlyClosed.length) || tooMany(removed.length) || lockUnknown > samples.length * 0.2 + 2) {
   result = {
     ...(before ?? { embedOff: [], lost: [] }),
     tried: today,
-    problem: `YouTube probably refused the check: ${fine} fine, ${noAnswer.length} without an answer, ${newlyClosed.length} newly closed, ${removed.length} removed, ${lockUnknown} without an answer about locks, of ${ids.length}`,
+    problem: `YouTube probably refused the check: ${fine} fine, ${noAnswer.length} without an answer, ${newlyClosed.length} newly closed, ${removed.length} removed, ${lockUnknown} of ${samples.length} without an answer about locks, of ${ids.length}`,
   };
 } else {
   const lostIds = new Set([...removed, ...newlyClosed, ...locked]);
