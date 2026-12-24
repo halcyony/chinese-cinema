@@ -13,11 +13,15 @@
 // If too many answers are missing, the old result is kept and `problem` says so,
 // because that means YouTube refused the check, not that the episodes are gone.
 //
-// Not covered: a video that is blocked in Singapore only.
+// Videos that are still there get a second question, to YouTube's "player" address:
+//   locked for paying channel members, or not available in Singapore = also lost.
+//   (It refuses to play anything for a server, but it still says these two things.)
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const DRY = process.argv.includes('--dry');
 const OEMBED = process.env.OEMBED_URL || 'https://www.youtube.com/oembed';
+const PLAYER = process.env.PLAYER_URL || 'https://www.youtube.com/youtubei/v1/player?prettyPrint=false';
+const COUNTRY = 'SG';
 const WAIT = Number(process.env.CHECK_WAIT_MS ?? 20000);
 const AT_ONCE = 4;
 const OUT = process.env.CHECK_OUT || 'data/episode-check.json';
@@ -49,14 +53,36 @@ async function ask(id) {
   return 0; // no usable answer
 }
 
-async function askAll(ids) {
+// '' = no lock found, 'members' or 'country' = locked, null = no usable answer
+async function askLock(id) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const r = await fetch(PLAYER, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ context: { client: { clientName: 'WEB', clientVersion: '2.20261201.00.00', hl: 'en', gl: COUNTRY } }, videoId: id }),
+        signal: AbortSignal.timeout(15000),
+      });
+      const d = await r.json();
+      if (r.ok && d.playabilityStatus) {
+        if (/members/i.test(d.playabilityStatus.reason ?? '')) return 'members';
+        const countries = d.microformat?.playerMicroformatRenderer?.availableCountries;
+        return countries && !countries.includes(COUNTRY) ? 'country' : '';
+      }
+    } catch {}
+    await sleep(Math.min(WAIT, 2000 * 2 ** attempt));
+  }
+  return null;
+}
+
+async function askAll(ids, how = ask) {
   const answers = new Map();
   const queue = [...ids];
   await Promise.all(
     Array.from({ length: AT_ONCE }, async () => {
       while (queue.length) {
         const id = queue.shift();
-        answers.set(id, await ask(id));
+        answers.set(id, await how(id));
       }
     })
   );
@@ -70,6 +96,11 @@ if (suspects.length) await sleep(WAIT);
 const second = suspects.length ? await askAll(suspects) : new Map();
 const answer = (id) => (first.get(id) === 200 ? 200 : second.get(id));
 
+const present = ids.filter((id) => [200, 401, 403].includes(answer(id)));
+const lock = await askAll(present, askLock);
+const lockUnknown = present.filter((id) => lock.get(id) === null).length;
+const locked = present.filter((id) => lock.get(id));
+
 const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10); // Singapore date
 const noAnswer = ids.filter((id) => answer(id) === 0);
 const closed = ids.filter((id) => [401, 403].includes(answer(id)));
@@ -80,14 +111,14 @@ const tooMany = (n) => n > Math.max(20, ids.length * 0.1);
 // On the first run many closed videos can be normal, later a jump means trouble.
 const newlyClosed = before ? closed.filter((id) => !knownEmbedOff.has(id)) : [];
 const fine = ids.filter((id) => answer(id) === 200).length;
-if (fine < ids.length / 2 || tooMany(noAnswer.length) || tooMany(newlyClosed.length) || tooMany(removed.length)) {
+if (fine < ids.length / 2 || tooMany(noAnswer.length) || tooMany(newlyClosed.length) || tooMany(removed.length) || tooMany(lockUnknown)) {
   result = {
     ...(before ?? { embedOff: [], lost: [] }),
     tried: today,
-    problem: `YouTube probably refused the check: ${fine} fine, ${noAnswer.length} without an answer, ${newlyClosed.length} newly closed, ${removed.length} removed, of ${ids.length}`,
+    problem: `YouTube probably refused the check: ${fine} fine, ${noAnswer.length} without an answer, ${newlyClosed.length} newly closed, ${removed.length} removed, ${lockUnknown} without an answer about locks, of ${ids.length}`,
   };
 } else {
-  const lostIds = new Set([...removed, ...newlyClosed]);
+  const lostIds = new Set([...removed, ...newlyClosed, ...locked]);
   const since = new Map((before?.lost ?? []).map((l) => [l.id, l.since]));
   result = {
     checked: today,
@@ -98,14 +129,14 @@ if (fine < ids.length / 2 || tooMany(noAnswer.length) || tooMany(newlyClosed.len
     embedOff: closed.filter((id) => !lostIds.has(id)),
     lost: episodes
       .filter((e) => lostIds.has(e.id))
-      .map((e) => ({ ...e, why: removed.includes(e.id) ? 'removed' : 'private or closed', since: since.get(e.id) ?? today })),
+      .map((e) => ({ ...e, why: removed.includes(e.id) ? 'removed' : { members: 'members only', country: 'blocked in Singapore' }[lock.get(e.id)] ?? 'private or closed', since: since.get(e.id) ?? today })),
   };
 }
 
 const byShow = {};
 for (const l of result.lost) (byShow[`${l.name} (${l.channel})`] ??= []).push(`S${l.season}E${l.episode}`);
-console.log(`${ids.length} videos: ${fine} fine, ${closed.length} closed, ${removed.length} removed, ${noAnswer.length} no answer`);
+console.log(`${ids.length} videos: ${fine} fine, ${closed.length} closed, ${removed.length} removed, ${noAnswer.length} no answer; locks: ${locked.length} found, ${lockUnknown} unknown`);
 if (result.problem) console.log('PROBLEM', result.problem);
-for (const [show, list] of Object.entries(byShow)) console.log(`LOST ${show}: ${list.length} (${list.slice(0, 12).join(' ')})`);
+for (const [show, list] of Object.entries(byShow)) console.log(`LOST ${show}: ${list.length} (${list.slice(0, 12).join(' ')}) ${[...new Set(result.lost.filter((l) => show.startsWith(l.name + ' (')).map((l) => l.why))].join(', ')}`);
 if (!DRY) writeFileSync(OUT, JSON.stringify(result, null, 1) + '\n');
 if (result.problem) process.exitCode = 1;
