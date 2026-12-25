@@ -1,0 +1,1157 @@
+{
+ "id": "org.wl.picks",
+ "version": "1.0.0",
+ "name": "My Picks",
+ "description": "Hand-picked films and series. Metadata and posters: TMDB.",
+ "types": [
+  "movie",
+  "series"
+ ],
+ "resources": [
+  "catalog",
+  {
+   "name": "meta",
+   "types": [
+    "series"
+   ],
+   "idPrefixes": [
+    "my-t"
+   ]
+  },
+  {
+   "name": "stream",
+   "types": [
+    "series"
+   ],
+   "idPrefixes": [
+    "my-t"
+   ]
+  }
+ ],
+ "idPrefixes": [
+  "tmdb:",
+  "my-t"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "magic-films",
+   "name": "Magic & Witches Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "magic-series",
+   "name": "Magic & Witches Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "detectives-films",
+   "name": "Brilliant Misfits Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "detectives-series",
+   "name": "Brilliant Misfits Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "thrones-films",
+   "name": "Thrones & Dragons Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "thrones-series",
+   "name": "Thrones & Dragons Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "space-films",
+   "name": "Deep Space Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "space-series",
+   "name": "Deep Space Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "time-films",
+   "name": "Time & Fate Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "time-series",
+   "name": "Time & Fate Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "medical-films",
+   "name": "Medical Genius Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "medical-series",
+   "name": "Medical Genius Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "ambition-films",
+   "name": "Obsessed with Greatness Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "ambition-series",
+   "name": "Obsessed with Greatness Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "empires-films",
+   "name": "Crime Empires Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "empires-series",
+   "name": "Crime Empires Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "futures-films",
+   "name": "Broken Futures Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "futures-series",
+   "name": "Broken Futures Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "occult-films",
+   "name": "Demons & the Occult Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "occult-series",
+   "name": "Demons & the Occult Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "mindbend-films",
+   "name": "Mind-Benders Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "mindbend-series",
+   "name": "Mind-Benders Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "heist-films",
+   "name": "The Perfect Heist Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "heist-series",
+   "name": "The Perfect Heist Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "twist-films",
+   "name": "Killer Twists Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "twist-series",
+   "name": "Killer Twists Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "edge-films",
+   "name": "Edge of Your Seat Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "edge-series",
+   "name": "Edge of Your Seat Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "feelgood-films",
+   "name": "Feel-Good Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "feelgood-series",
+   "name": "Feel-Good Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "cosy-films",
+   "name": "Cosy Nights Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "cosy-series",
+   "name": "Cosy Nights Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "underdog-films",
+   "name": "Underdogs Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "underdog-series",
+   "name": "Underdogs Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "survival-films",
+   "name": "Survival Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "survival-series",
+   "name": "Survival Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "revenge-films",
+   "name": "Revenge Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "revenge-series",
+   "name": "Revenge Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "short-films",
+   "name": "Under 100 Minutes Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "binge-series",
+   "name": "Weekend Binge Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "gems-films",
+   "name": "Hidden Gems Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "gems-series",
+   "name": "Hidden Gems Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "isekai-series",
+   "name": "Isekai Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "cultivation-series",
+   "name": "Cultivation Heroes Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "shonen-series",
+   "name": "Shonen Legends Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "powerup-series",
+   "name": "Level Up Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "donghua-series",
+   "name": "Donghua Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "sports-films",
+   "name": "Sports Anime Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "sports-series",
+   "name": "Sports Anime Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "cosyanime-series",
+   "name": "Cosy Anime Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "darkanime-series",
+   "name": "Dark Anime Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "animefilm-films",
+   "name": "Anime Films Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-action-films",
+   "name": "Action Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-action-series",
+   "name": "Action Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-animation-films",
+   "name": "Animation Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-animation-series",
+   "name": "Animation Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-comedy-films",
+   "name": "Comedy Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-comedy-series",
+   "name": "Comedy Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-crime-films",
+   "name": "Crime Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-crime-series",
+   "name": "Crime Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-drama-films",
+   "name": "Drama Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-drama-series",
+   "name": "Drama Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-fantasy-films",
+   "name": "Fantasy Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-fantasy-series",
+   "name": "Fantasy Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-horror-films",
+   "name": "Horror Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-horror-series",
+   "name": "Horror Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-mystery-films",
+   "name": "Mystery Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-mystery-series",
+   "name": "Mystery Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-romance-films",
+   "name": "Romance Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-scifi-films",
+   "name": "Science Fiction Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-scifi-series",
+   "name": "Science Fiction Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-superhero-films",
+   "name": "Superheroes Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-thriller-films",
+   "name": "Thrillers Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-war-films",
+   "name": "War & History Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-mini-series",
+   "name": "Limited Series Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "g-doc-films",
+   "name": "Documentaries Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "g-doc-series",
+   "name": "Documentaries Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "kfantasy-films",
+   "name": "K-Drama Magic Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "kfantasy-series",
+   "name": "K-Drama Magic Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "kthriller-films",
+   "name": "K-Drama Thrillers Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "kthriller-series",
+   "name": "K-Drama Thrillers Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "kfilm-films",
+   "name": "Korean Cinema Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "japan-films",
+   "name": "Japan Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "japan-series",
+   "name": "Japan Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "thai-films",
+   "name": "Thailand Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "thai-series",
+   "name": "Thailand Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "xianxia-series",
+   "name": "Xianxia & Wuxia Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "cthriller-films",
+   "name": "Chinese Thrillers Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "cthriller-series",
+   "name": "Chinese Thrillers Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "british-series",
+   "name": "British TV Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "nordic-films",
+   "name": "Nordic Noir Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "nordic-series",
+   "name": "Nordic Noir Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "europe-films",
+   "name": "Europe Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "europe-series",
+   "name": "Europe Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "india-films",
+   "name": "India Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "india-series",
+   "name": "India Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-marvel-films-films",
+   "name": "Marvel Films Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-marvel-shows-films",
+   "name": "Marvel Series Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-marvel-shows-series",
+   "name": "Marvel Series Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-xmen-films",
+   "name": "X-Men Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-xmen-series",
+   "name": "X-Men Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-spider-films",
+   "name": "Spider-Man Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-spider-series",
+   "name": "Spider-Man Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-dc-films",
+   "name": "DC Universe Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-dc-series",
+   "name": "DC Universe Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-potter-films",
+   "name": "Wizarding World Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-potter-series",
+   "name": "Wizarding World Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-middleearth-films",
+   "name": "Middle-earth Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-middleearth-series",
+   "name": "Middle-earth Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-westeros-series",
+   "name": "Westeros Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-starwars-films",
+   "name": "Star Wars Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-starwars-series",
+   "name": "Star Wars Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-startrek-films",
+   "name": "Star Trek Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-startrek-series",
+   "name": "Star Trek Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-dune-films",
+   "name": "Dune Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-dune-series",
+   "name": "Dune Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-jurassic-films",
+   "name": "Jurassic Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-jurassic-series",
+   "name": "Jurassic Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-apes-films",
+   "name": "Planet of the Apes Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-apes-series",
+   "name": "Planet of the Apes Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-monsters-films",
+   "name": "Giant Monsters Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-monsters-series",
+   "name": "Giant Monsters Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-alien-films",
+   "name": "Alien & Predator Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-alien-series",
+   "name": "Alien & Predator Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-matrix-films",
+   "name": "Cyberpunk Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-matrix-series",
+   "name": "Cyberpunk Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-mission-films",
+   "name": "Mission: Impossible Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-mission-series",
+   "name": "Mission: Impossible Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-bond-films",
+   "name": "James Bond Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-wick-films",
+   "name": "Hitmen & Assassins Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-wick-series",
+   "name": "Hitmen & Assassins Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-pirates-films",
+   "name": "Pirates & Adventure Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-pirates-series",
+   "name": "Pirates & Adventure Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-hunger-films",
+   "name": "Games to the Death Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-knives-films",
+   "name": "Murder Mysteries Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-knives-series",
+   "name": "Murder Mysteries Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-pixar-films",
+   "name": "Pixar Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-pixar-series",
+   "name": "Pixar Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "f-ghibli-films",
+   "name": "Studio Ghibli Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "f-ghibli-series",
+   "name": "Studio Ghibli Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-nolan-films",
+   "name": "Christopher Nolan Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-villeneuve-films",
+   "name": "Denis Villeneuve Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-fincher-films",
+   "name": "David Fincher Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-chazelle-films",
+   "name": "Damien Chazelle Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-aronofsky-films",
+   "name": "Darren Aronofsky Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-peele-films",
+   "name": "Horror's New Voices Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-bong-films",
+   "name": "Bong Joon Ho Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-parkchanwook-films",
+   "name": "Park Chan-wook Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-deltoro-films",
+   "name": "Guillermo del Toro Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-wright-films",
+   "name": "Edgar Wright Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-tarantino-films",
+   "name": "Quentin Tarantino Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-cameron-films",
+   "name": "James Cameron Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-spielberg-films",
+   "name": "Steven Spielberg Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-ridley-films",
+   "name": "Ridley Scott Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-gerwig-films",
+   "name": "Greta Gerwig Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "d-weir-films",
+   "name": "Peter Weir Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "era-10s-films",
+   "name": "The 2010s Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "era-00s-films",
+   "name": "The 2000s Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "era-90s-films",
+   "name": "The 90s Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "era-80s-films",
+   "name": "The 80s Films",
+   "showInHome": false,
+   "extra": []
+  }
+ ]
+}

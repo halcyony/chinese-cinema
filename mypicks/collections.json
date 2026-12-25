@@ -1,0 +1,6785 @@
+[
+ {
+  "id": "my-new",
+  "title": "New & Hot",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-n-films",
+    "title": "New Films",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/n-films.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "In the last months",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.desc",
+      "filters": {
+       "voteCountGte": 150,
+       "withoutGenres": "99"
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "voteCountGte": 50
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Horror",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.desc",
+      "filters": {
+       "withGenres": "27",
+       "voteCountGte": 80
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Sci-fi & fantasy",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.desc",
+      "filters": {
+       "withGenres": "878|14",
+       "voteCountGte": 80
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-n-series",
+    "title": "New Series",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/n-series.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "New series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "voteCountGte": 40,
+       "withoutGenres": "99|10764|10767|10763|10766"
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "voteCountGte": 50,
+       "withoutGenres": "10764|10767|10763|10766"
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Sci-fi & fantasy",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withGenres": "10765",
+       "voteCountGte": 30
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Crime & mystery",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withGenres": "80|9648",
+       "voteCountGte": 25
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-n-anime",
+    "title": "New Anime",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/n-anime.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "New anime",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "ja",
+       "voteCountGte": 8
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "ja",
+       "voteCountGte": 30
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New donghua",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "zh",
+       "voteCountGte": 2
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Anime films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "ja",
+       "voteCountGte": 20
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-n-asia",
+    "title": "New from Asia",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/n-asia.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Korean series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withOriginalLanguage": "ko",
+       "withoutGenres": "10764|10767|16",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Chinese series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withOriginalLanguage": "zh",
+       "withoutGenres": "16|10764|10767",
+       "voteCountGte": 5
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Japanese series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withOriginalLanguage": "ja",
+       "withoutGenres": "16|10764|10767",
+       "voteCountGte": 4
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Thai series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withOriginalLanguage": "th",
+       "voteCountGte": 4
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Asian films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.desc",
+      "filters": {
+       "withOriginalLanguage": "ko|zh|cn|ja|th",
+       "withoutGenres": "16|99",
+       "voteCountGte": 20
+      }
+     }
+    ],
+    "catalogSources": []
+   }
+  ]
+ },
+ {
+  "id": "my-foryou",
+  "title": "Made for You",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-magic",
+    "title": "Magic & Witches",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/magic.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "magic-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "magic-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "616|2343|3133",
+       "voteCountGte": 30
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "616|2343",
+       "voteCountGte": 100
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "magic-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "magic-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-detectives",
+    "title": "Brilliant Misfits",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/detectives.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "detectives-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "detectives-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "12570|207046",
+       "voteCountGte": 30
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "12570|207046",
+       "voteCountGte": 100
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "detectives-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "detectives-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-thrones",
+    "title": "Thrones & Dragons",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/thrones.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "thrones-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "thrones-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "12554",
+       "voteCountGte": 40
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "12554",
+       "voteCountGte": 300
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "thrones-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "thrones-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-space",
+    "title": "Deep Space",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/space.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "space-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "space-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "3801",
+       "voteCountGte": 300
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "3801",
+       "voteCountGte": 30
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "space-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "space-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-time",
+    "title": "Time & Fate",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/time.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "time-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "time-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "4379",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "4379",
+       "voteCountGte": 30
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "time-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "time-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-medical",
+    "title": "Medical Genius",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/medical.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "medical-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "medical-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "208788|11612",
+       "voteCountGte": 60
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "medical-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "medical-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-ambition",
+    "title": "Obsessed with Greatness",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/ambition.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "ambition-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "ambition-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "ambition-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "ambition-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-empires",
+    "title": "Crime Empires",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/empires.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "empires-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "empires-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "10291",
+       "voteCountGte": 60
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "10291",
+       "voteCountGte": 500
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "empires-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "empires-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-futures",
+    "title": "Broken Futures",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/futures.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "futures-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "futures-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "4565",
+       "voteCountGte": 400
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "4565",
+       "voteCountGte": 60
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "futures-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "futures-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-occult",
+    "title": "Demons & the Occult",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/occult.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "occult-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "occult-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "161261",
+       "voteCountGte": 150
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "occult-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "occult-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "my-moods",
+  "title": "Moods",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-mindbend",
+    "title": "Mind-Benders",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/mindbend.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "mindbend-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "mindbend-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "mindbend-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "mindbend-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-heist",
+    "title": "The Perfect Heist",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/heist.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "heist-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "heist-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "10051",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "10051",
+       "voteCountGte": 20
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "heist-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "heist-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-twist",
+    "title": "Killer Twists",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/twist.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "twist-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "twist-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "twist-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "twist-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-edge",
+    "title": "Edge of Your Seat",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/edge.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "edge-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "edge-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "edge-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "edge-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-feelgood",
+    "title": "Feel-Good",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/feelgood.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "feelgood-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "feelgood-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "feelgood-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "feelgood-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-cosy",
+    "title": "Cosy Nights",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/cosy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "cosy-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "cosy-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "12570|207046",
+       "voteCountGte": 30
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "cosy-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "cosy-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-underdog",
+    "title": "Underdogs",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/underdog.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "underdog-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "underdog-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "240",
+       "voteCountGte": 150
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "underdog-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "underdog-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-survival",
+    "title": "Survival",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/survival.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "survival-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "survival-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "10349",
+       "voteCountGte": 500
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "10349",
+       "voteCountGte": 50
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "survival-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "survival-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-revenge",
+    "title": "Revenge",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/revenge.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "revenge-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "revenge-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "9748",
+       "voteCountGte": 800
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "revenge-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "revenge-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-short",
+    "title": "Under 100 Minutes",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/short.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "short-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "short-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-binge",
+    "title": "Weekend Binge",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/binge.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "binge-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More limited series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "11162",
+       "voteCountGte": 100
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "binge-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-gems",
+    "title": "Hidden Gems",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/gems.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "gems-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "gems-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "gems-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "gems-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "my-anime",
+  "title": "Anime",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-isekai",
+    "title": "Isekai",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/isekai.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "isekai-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "237451",
+       "voteCountGte": 30
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "isekai-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-cultivation",
+    "title": "Cultivation Heroes",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/cultivation.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "cultivation-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "zh",
+       "voteCountGte": 2
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "zh",
+       "voteCountGte": 5
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "cultivation-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-shonen",
+    "title": "Shonen Legends",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/shonen.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "shonen-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "207826",
+       "voteCountGte": 80
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "shonen-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-powerup",
+    "title": "Level Up",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/powerup.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "powerup-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "powerup-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-donghua",
+    "title": "Donghua",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/donghua.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "donghua-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "zh",
+       "voteCountGte": 15
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "donghua-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-sports",
+    "title": "Sports Anime",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/sports.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "sports-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "sports-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More sports anime",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "ja",
+       "withKeywords": "6075",
+       "voteCountGte": 15
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "sports-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "sports-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-cosyanime",
+    "title": "Cosy Anime",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/cosyanime.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "cosyanime-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More quiet anime",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "291483",
+       "voteCountGte": 5
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "cosyanime-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-darkanime",
+    "title": "Dark Anime",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/darkanime.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "darkanime-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "darkanime-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-animefilm",
+    "title": "Anime Films",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/animefilm.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "animefilm-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "ja",
+       "voteCountGte": 150
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "ja",
+       "voteCountGte": 400
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "animefilm-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "my-genres",
+  "title": "Genres",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-g-action",
+    "title": "Action",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-action.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-action-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-action-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "28",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "10759",
+       "voteCountGte": 100,
+       "withoutGenres": "16"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-action-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-action-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-animation",
+    "title": "Animation",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-animation.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-animation-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-animation-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "en",
+       "voteCountGte": 300
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "en",
+       "voteCountGte": 100
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-animation-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-animation-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-comedy",
+    "title": "Comedy",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-comedy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-comedy-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-comedy-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "35",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "35",
+       "voteCountGte": 100,
+       "withoutGenres": "16"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-comedy-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-comedy-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-crime",
+    "title": "Crime",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-crime.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-crime-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-crime-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "80",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "80",
+       "voteCountGte": 100,
+       "withoutGenres": "16"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-crime-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-crime-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-drama",
+    "title": "Drama",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-drama.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-drama-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-drama-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withGenres": "18",
+       "voteCountGte": 2000
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withGenres": "18",
+       "voteCountGte": 400,
+       "withoutGenres": "16"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-drama-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-drama-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-fantasy",
+    "title": "Fantasy",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-fantasy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-fantasy-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-fantasy-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "14",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "10765",
+       "voteCountGte": 100,
+       "withoutGenres": "16"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-fantasy-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-fantasy-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-horror",
+    "title": "Horror",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-horror.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-horror-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-horror-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "27",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.desc",
+      "filters": {
+       "withGenres": "27",
+       "voteCountGte": 80
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-horror-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-horror-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-mystery",
+    "title": "Mystery",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-mystery.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-mystery-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-mystery-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "9648",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "9648",
+       "voteCountGte": 100,
+       "withoutGenres": "16"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-mystery-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-mystery-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-romance",
+    "title": "Romance",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-romance.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-romance-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "10749",
+       "voteCountGte": 200
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-romance-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-scifi",
+    "title": "Science Fiction",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-scifi.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-scifi-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-scifi-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "878",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "10765",
+       "voteCountGte": 100,
+       "withoutGenres": "16"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-scifi-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-scifi-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-superhero",
+    "title": "Superheroes",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-superhero.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-superhero-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "9715",
+       "voteCountGte": 200
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "9715",
+       "voteCountGte": 60
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-superhero-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-thriller",
+    "title": "Thrillers",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-thriller.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-thriller-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "53",
+       "voteCountGte": 200
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-thriller-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-war",
+    "title": "War & History",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-war.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-war-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "10752|36",
+       "voteCountGte": 200
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-war-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-mini",
+    "title": "Limited Series",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-mini.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-mini-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "11162",
+       "voteCountGte": 100
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-mini-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-g-doc",
+    "title": "Documentaries",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/g-doc.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-doc-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-doc-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "99",
+       "voteCountGte": 60
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "99",
+       "withoutGenres": "10764|10767",
+       "voteCountGte": 40
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "g-doc-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "g-doc-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "my-world",
+  "title": "Asia & World",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-kfantasy",
+    "title": "K-Drama Magic",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/kfantasy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "kfantasy-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "kfantasy-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "ko",
+       "withGenres": "10765",
+       "voteCountGte": 30
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "kfantasy-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "kfantasy-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-kthriller",
+    "title": "K-Drama Thrillers",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/kthriller.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "kthriller-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "kthriller-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "ko",
+       "withGenres": "80|9648",
+       "voteCountGte": 30
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "kthriller-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "kthriller-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-kfilm",
+    "title": "Korean Cinema",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/kfilm.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "kfilm-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "ko",
+       "voteCountGte": 100
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withOriginalLanguage": "ko",
+       "voteCountGte": 300
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "kfilm-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-japan",
+    "title": "Japan",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/japan.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "japan-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "japan-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "ja",
+       "withoutGenres": "16",
+       "voteCountGte": 60
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "ja",
+       "withoutGenres": "16|10764|10767",
+       "voteCountGte": 15
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "japan-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "japan-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-thai",
+    "title": "Thailand",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/thai.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "thai-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "thai-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "th",
+       "voteCountGte": 15
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "th",
+       "voteCountGte": 30
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "thai-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "thai-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-xianxia",
+    "title": "Xianxia & Wuxia",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/xianxia.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "xianxia-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "zh",
+       "withKeywords": "184656|234890|377550",
+       "withoutGenres": "16",
+       "voteCountGte": 5
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "xianxia-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-cthriller",
+    "title": "Chinese Thrillers",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/cthriller.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "cthriller-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "cthriller-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "zh",
+       "withGenres": "80|9648",
+       "withoutGenres": "16",
+       "voteCountGte": 6
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "cthriller-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "cthriller-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-british",
+    "title": "British TV",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/british.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "british-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginCountry": "GB",
+       "withoutGenres": "10764|10767|10763|10766|10762",
+       "voteCountGte": 80
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withOriginCountry": "GB",
+       "withGenres": "18|80|9648|10765",
+       "voteCountGte": 10
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "british-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-nordic",
+    "title": "Nordic Noir",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/nordic.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "nordic-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "nordic-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginCountry": "SE|DK|NO|FI|IS",
+       "withGenres": "80|9648|18",
+       "voteCountGte": 15
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "nordic-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "nordic-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-europe",
+    "title": "Europe",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/europe.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "europe-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "europe-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "fr|de|es|it",
+       "withGenres": "80|9648|18|10765",
+       "withoutGenres": "10766|10764|16",
+       "voteCountGte": 150
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "More films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "fr|de|es|it",
+       "voteCountGte": 500
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "europe-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "europe-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-india",
+    "title": "India",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/india.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "india-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "india-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withOriginalLanguage": "hi|te|ta|ml|kn",
+       "voteCountGte": 60
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "india-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "india-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "my-services",
+  "title": "Streaming services",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-p-netflix",
+    "title": "Netflix",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/p-netflix.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "213",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 40
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withNetworks": "213",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withNetworks": "213",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 300
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "watchRegion": "SG",
+       "withWatchProviders": "8",
+       "voteCountGte": 100
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-p-hbo",
+    "title": "HBO",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/p-hbo.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "49",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 40
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withNetworks": "49",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withNetworks": "49",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 300
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "HBO Max",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "3186",
+       "voteCountGte": 20
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-p-apple",
+    "title": "Apple TV",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/p-apple.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "2552",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 40
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withNetworks": "2552",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withNetworks": "2552",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 300
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-p-disney",
+    "title": "Disney+",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/p-disney.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "2739",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 40
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withNetworks": "2739",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withNetworks": "2739",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 300
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-p-prime",
+    "title": "Prime Video",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/p-prime.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "1024",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 40
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withNetworks": "1024",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withNetworks": "1024",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 300
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-p-hulu",
+    "title": "Hulu & FX",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/p-hulu.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "453",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 40
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withNetworks": "453",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withNetworks": "453",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 300
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "FX",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "88",
+       "voteCountGte": 40
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-p-amc",
+    "title": "AMC",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/p-amc.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "174",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 40
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withNetworks": "174",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withNetworks": "174",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 300
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-p-bbc",
+    "title": "BBC",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/p-bbc.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Popular now",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "4",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 40
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "New",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withNetworks": "4",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 10
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withNetworks": "4",
+       "withoutGenres": "10762|10763|10764|10766|10767",
+       "voteCountGte": 300
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Channel 4",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "26",
+       "voteCountGte": 30
+      }
+     }
+    ],
+    "catalogSources": []
+   },
+   {
+    "id": "my-p-crunchyroll",
+    "title": "Anime Channels",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/neon/p-crunchyroll.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "tmdb",
+      "title": "Crunchyroll originals",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withNetworks": "1112",
+       "voteCountGte": 5
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular anime",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "ja",
+       "voteCountGte": 100
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated anime",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "withGenres": "16",
+       "withOriginalLanguage": "ja",
+       "voteCountGte": 400
+      }
+     }
+    ],
+    "catalogSources": []
+   }
+  ]
+ },
+ {
+  "id": "my-franchises",
+  "title": "Franchises",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-f-marvel-films",
+    "title": "Marvel Films",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-marvel-films.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-marvel-films-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Newest first",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.desc",
+      "filters": {
+       "withKeywords": "180547",
+       "voteCountGte": 5
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-marvel-films-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-marvel-shows",
+    "title": "Marvel Series",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-marvel-shows.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-marvel-shows-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-marvel-shows-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Newest first",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "first_air_date.desc",
+      "filters": {
+       "withKeywords": "180547",
+       "voteCountGte": 5
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-marvel-shows-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-marvel-shows-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-xmen",
+    "title": "X-Men",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-xmen.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-xmen-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-xmen-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "X-Men films",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 748,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-xmen-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-xmen-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-spider",
+    "title": "Spider-Man",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-spider.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-spider-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-spider-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Tobey Maguire",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 556,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Andrew Garfield",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 125574,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Tom Holland",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 531241,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-spider-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-spider-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-dc",
+    "title": "DC Universe",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-dc.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-dc-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-dc-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Newest first",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.desc",
+      "filters": {
+       "withCompanies": "9993|184898",
+       "voteCountGte": 20
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-dc-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-dc-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-potter",
+    "title": "Wizarding World",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-potter.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-potter-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-potter-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Harry Potter",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 1241,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Fantastic Beasts",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 435259,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-potter-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-potter-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-middleearth",
+    "title": "Middle-earth",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-middleearth.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-middleearth-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-middleearth-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "The Lord of the Rings",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 119,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "The Hobbit",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 121938,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-middleearth-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-middleearth-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-westeros",
+    "title": "Westeros",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-westeros.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-westeros-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-westeros-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-starwars",
+    "title": "Star Wars",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-starwars.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-starwars-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-starwars-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Films in order",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 10,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-starwars-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-starwars-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-startrek",
+    "title": "Star Trek",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-startrek.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-startrek-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-startrek-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "New films",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 115575,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Original films",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 151,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Next Generation",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 115570,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-startrek-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-startrek-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-dune",
+    "title": "Dune",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-dune.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-dune-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-dune-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-dune-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-dune-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-jurassic",
+    "title": "Jurassic",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-jurassic.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-jurassic-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-jurassic-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-jurassic-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-jurassic-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-apes",
+    "title": "Planet of the Apes",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-apes.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-apes-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-apes-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Reboot",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 173710,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Originals",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 1709,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-apes-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-apes-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-monsters",
+    "title": "Giant Monsters",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-monsters.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-monsters-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-monsters-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More kaiju",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "161791",
+       "voteCountGte": 30
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-monsters-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-monsters-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-alien",
+    "title": "Alien & Predator",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-alien.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-alien-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-alien-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Alien",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 8091,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Predator",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 399,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-alien-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-alien-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-matrix",
+    "title": "Cyberpunk",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-matrix.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-matrix-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-matrix-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "The Matrix",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 2344,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "The Terminator",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 528,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-matrix-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-matrix-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-mission",
+    "title": "Mission: Impossible",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-mission.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-mission-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-mission-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-mission-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-mission-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-bond",
+    "title": "James Bond",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-bond.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-bond-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All Bond films",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 645,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-bond-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-wick",
+    "title": "Hitmen & Assassins",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-wick.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-wick-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-wick-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "John Wick",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 404609,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-wick-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-wick-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-pirates",
+    "title": "Pirates & Adventure",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-pirates.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-pirates-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-pirates-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Pirates of the Caribbean",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 295,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-pirates-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-pirates-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-hunger",
+    "title": "Games to the Death",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-hunger.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-hunger-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "The Hunger Games",
+      "tmdbSourceType": "COLLECTION",
+      "tmdbId": 131635,
+      "mediaType": "MOVIE",
+      "sortBy": "primary_release_date.asc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-hunger-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-knives",
+    "title": "Murder Mysteries",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-knives.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-knives-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-knives-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "More whodunits",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "withKeywords": "12570|207046",
+       "voteCountGte": 100
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-knives-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-knives-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-pixar",
+    "title": "Pixar",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-pixar.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-pixar-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-pixar-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All Pixar",
+      "tmdbSourceType": "COMPANY",
+      "tmdbId": 3,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-pixar-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-pixar-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-f-ghibli",
+    "title": "Studio Ghibli",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/f-ghibli.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-ghibli-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-ghibli-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All Studio Ghibli",
+      "tmdbSourceType": "COMPANY",
+      "tmdbId": 10342,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "f-ghibli-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "f-ghibli-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "my-directors",
+  "title": "Directors",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-d-nolan",
+    "title": "Christopher Nolan",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-nolan.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-nolan-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 525,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-nolan-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-villeneuve",
+    "title": "Denis Villeneuve",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-villeneuve.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-villeneuve-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 137427,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-villeneuve-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-fincher",
+    "title": "David Fincher",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-fincher.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-fincher-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 7467,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-fincher-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-chazelle",
+    "title": "Damien Chazelle",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-chazelle.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-chazelle-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 136495,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-chazelle-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-aronofsky",
+    "title": "Darren Aronofsky",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-aronofsky.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-aronofsky-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 6431,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-aronofsky-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-peele",
+    "title": "Horror's New Voices",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-peele.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-peele-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Jordan Peele",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 291263,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Curry Barker",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 2381985,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Ari Aster",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 1145520,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Robert Eggers",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 138781,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     },
+     {
+      "provider": "tmdb",
+      "title": "Zach Cregger",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 84833,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-peele-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-bong",
+    "title": "Bong Joon Ho",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-bong.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-bong-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 21684,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-bong-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-parkchanwook",
+    "title": "Park Chan-wook",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-parkchanwook.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-parkchanwook-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 10099,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-parkchanwook-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-deltoro",
+    "title": "Guillermo del Toro",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-deltoro.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-deltoro-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 10828,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-deltoro-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-wright",
+    "title": "Edgar Wright",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-wright.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-wright-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 11090,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-wright-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-tarantino",
+    "title": "Quentin Tarantino",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-tarantino.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-tarantino-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 138,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-tarantino-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-cameron",
+    "title": "James Cameron",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-cameron.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-cameron-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 2710,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-cameron-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-spielberg",
+    "title": "Steven Spielberg",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-spielberg.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-spielberg-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 488,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-spielberg-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-ridley",
+    "title": "Ridley Scott",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-ridley.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-ridley-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 578,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-ridley-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-gerwig",
+    "title": "Greta Gerwig",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-gerwig.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-gerwig-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 45400,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-gerwig-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-d-weir",
+    "title": "Peter Weir",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/d-weir.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-weir-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "All films",
+      "tmdbSourceType": "DIRECTOR",
+      "tmdbId": 2690,
+      "mediaType": "MOVIE",
+      "sortBy": "popularity.desc",
+      "filters": {}
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "d-weir-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "my-decades",
+  "title": "Decades",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "my-era-10s",
+    "title": "The 2010s",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/era-10s.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "era-10s-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "releaseDateGte": "2010-01-01",
+       "releaseDateLte": "2019-12-31",
+       "voteCountGte": 2500
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "releaseDateGte": "2010-01-01",
+       "releaseDateLte": "2019-12-31",
+       "voteCountGte": 200,
+       "withoutGenres": "10764|10767|10763|10766"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "era-10s-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-era-00s",
+    "title": "The 2000s",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/era-00s.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "era-00s-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "releaseDateGte": "2000-01-01",
+       "releaseDateLte": "2009-12-31",
+       "voteCountGte": 2500
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "releaseDateGte": "2000-01-01",
+       "releaseDateLte": "2009-12-31",
+       "voteCountGte": 200,
+       "withoutGenres": "10764|10767|10763|10766"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "era-00s-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-era-90s",
+    "title": "The 90s",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/era-90s.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "era-90s-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "releaseDateGte": "1990-01-01",
+       "releaseDateLte": "1999-12-31",
+       "voteCountGte": 2500
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "releaseDateGte": "1990-01-01",
+       "releaseDateLte": "1999-12-31",
+       "voteCountGte": 200,
+       "withoutGenres": "10764|10767|10763|10766"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "era-90s-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-era-80s",
+    "title": "The 80s",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/era-80s.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "era-80s-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "Best rated films",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "MOVIE",
+      "sortBy": "vote_average.desc",
+      "filters": {
+       "releaseDateGte": "1980-01-01",
+       "releaseDateLte": "1989-12-31",
+       "voteCountGte": 2500
+      }
+     },
+     {
+      "provider": "tmdb",
+      "title": "Popular series",
+      "tmdbSourceType": "DISCOVER",
+      "mediaType": "TV",
+      "sortBy": "popularity.desc",
+      "filters": {
+       "releaseDateGte": "1980-01-01",
+       "releaseDateLte": "1989-12-31",
+       "voteCountGte": 200,
+       "withoutGenres": "10764|10767|10763|10766"
+      }
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "era-80s-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   }
+  ]
+ }
+]
