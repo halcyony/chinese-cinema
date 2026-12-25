@@ -14,7 +14,7 @@
 - Live: 51 hand-picked lists (`data/picks.txt`), 762 films and 256 series. Three tiles (new-movies, new-dramas, top-movies) are TMDB queries that Nuvio runs itself, in its own TMDB language.
 - Checked in Nuvio Desktop: import, tiles, posters, titles.
 - Source check of 24 Dec 2026 (episode 1 of every drama, tried twice when empty; 120 random films): 157 of 315 dramas (YouTube not counted) and 112 of 120 films had at least one result. Results per title: `data/sources.json`. The dramas still off the lists: `data/dropped.txt` (62; put an id back in `picks.txt` to restore it).
-- Dramas keep the hand-picked order. 新包青天 (2008) has no source but stays at the end of `tv-judge`, because the owner may add his own copy.
+- Dramas keep the hand-picked order. 新包青天 (2008) has no source but stays at the end of `tv-judge`, because it was kept for a copy of his own; on 26 Dec 2026 he said the YouTube versions are enough, so it can go.
 - One indexer (100 requests a day) ran out during the check, so a few dropped titles may have a source there. Films had usenet copies about as often without it.
 
 - YouTube shows (`data/youtube.json`): 127 dramas, 6,474 episodes, that a channel offers in full on YouTube. Each gets its own id (`huayu-...`), a details page and one play file per episode. Nuvio plays them itself (YouTube ids are supported from TV app 1.1.0); a second source opens the YouTube app. 包青天 (1993) was tested on the TV and on the desktop app on 24 Dec 2026.
