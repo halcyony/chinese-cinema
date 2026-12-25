@@ -3,7 +3,7 @@
 // changed, nothing is translated, no Claude key is used, no next episode is searched.
 //   node /tmp/try-words.mjs 4 [tt...]     (at most 4 titles)
 // Prints counts, file ids and seconds; no address and no line of a subtitle.
-import { copyFile, mkdtemp, mkdir, readFile, cp } from 'node:fs/promises';
+import { writeFile, copyFile, mkdtemp, mkdir, readFile, cp } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 const at = (f) => import(path.join(process.cwd(), 'src', f));
@@ -26,7 +26,8 @@ for (const i of items) {
   if (!there) continue;
   const m = JSON.parse(await readFile(path.join(config.resultsDir, `${key}.meta.json`), 'utf8'));
   const label = `${i.video.imdbId}${i.video.season ? ` S${i.video.season}E${i.video.episode}` : ''}`;
-  if (m.timing?.ruler !== 'own') { console.log(`${label}: saved timing from ${m.timing?.ruler ?? 'nothing'}, not read`); if (!ids.length) continue; }
+  // Saved before v0.20: no timing noted. The live add-on would not read those; here they are tried as if it were.
+  if (!m.timing) await writeFile(path.join(config.resultsDir, `${key}.meta.json`), JSON.stringify({ ...m, timing: { ruler: 'own', ok: true, share: 1, points: [] } }));
   n++;
   console.log(`${label} ${i.filename.slice(0, 50)}\n   before: ${await state(key)}`);
   const t = Date.now(); const lines = [];
