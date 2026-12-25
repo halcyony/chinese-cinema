@@ -1,6 +1,6 @@
 # 华语影院 · Chinese cinema collection
 
-A Nuvio collection of Chinese, Cantonese and Hokkien films and dramas: 7 rows, 52 hand-drawn cover tiles, and hand-picked lists that lean towards the Shaw Brothers era and Hong Kong classics.
+A Nuvio collection of Chinese, Cantonese and Hokkien films and dramas: 7 rows, 54 hand-drawn cover tiles, and hand-picked lists that lean towards the Shaw Brothers era and Hong Kong classics.
 
 ## Use it in Nuvio
 1. Install the add-on: `https://halcyony.github.io/chinese-cinema/addon/manifest.json`

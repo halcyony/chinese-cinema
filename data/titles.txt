@@ -50,3 +50,5 @@ era-70|七十年代
 era-80|八十年代
 era-90|九十年代
 era-00|千禧年代
+tv-singing|歌唱综艺
+shaw-comedy|邵氏喜剧

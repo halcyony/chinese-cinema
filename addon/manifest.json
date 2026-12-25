@@ -34,6 +34,13 @@
  ],
  "catalogs": [
   {
+   "type": "movie",
+   "id": "top-movies",
+   "name": "高分电影",
+   "showInHome": false,
+   "extra": []
+  },
+  {
    "type": "series",
    "id": "top-dramas",
    "name": "高分剧集",
@@ -44,6 +51,13 @@
    "type": "movie",
    "id": "family",
    "name": "合家欢",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tv-singing",
+   "name": "歌唱综艺",
    "showInHome": false,
    "extra": []
   },
@@ -100,6 +114,13 @@
    "type": "movie",
    "id": "shaw-musical",
    "name": "歌舞片",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
+   "id": "shaw-comedy",
+   "name": "邵氏喜剧",
    "showInHome": false,
    "extra": []
   },
@@ -323,7 +344,14 @@
   {
    "type": "movie",
    "id": "lang-cantonese",
-   "name": "粤语",
+   "name": "粤语 电影",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "lang-cantonese-tv",
+   "name": "粤语 剧集",
    "showInHome": false,
    "extra": []
   },
@@ -351,7 +379,14 @@
   {
    "type": "movie",
    "id": "lang-sgmy",
-   "name": "新马",
+   "name": "新马 电影",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "lang-sgmy-tv",
+   "name": "新马 剧集",
    "showInHome": false,
    "extra": []
   },

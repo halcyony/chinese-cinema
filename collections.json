@@ -88,8 +88,19 @@
     "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/top-movies-bg.jpg",
     "sources": [
      {
-      "provider": "tmdb",
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "top-movies",
+      "catalogName": "高分电影",
       "title": "高分电影",
+      "genre": null
+     },
+     {
+      "provider": "tmdb",
+      "title": "自动更新",
       "tmdbSourceType": "DISCOVER",
       "mediaType": "MOVIE",
       "sortBy": "vote_average.desc",
@@ -99,7 +110,18 @@
       }
      }
     ],
-    "catalogSources": []
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "top-movies",
+      "catalogName": "高分电影",
+      "title": "高分电影",
+      "genre": null
+     }
+    ]
    },
    {
     "id": "huayu-top-dramas",
@@ -165,6 +187,40 @@
       "catalogId": "family",
       "catalogName": "合家欢",
       "title": "合家欢",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-tv-singing",
+    "title": "歌唱综艺",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-singing.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/tv-singing-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-singing",
+      "catalogName": "歌唱综艺",
+      "title": "歌唱综艺",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "tv-singing",
+      "catalogName": "歌唱综艺",
+      "title": "歌唱综艺",
       "genre": null
      }
     ]
@@ -447,6 +503,40 @@
       "catalogId": "shaw-musical",
       "catalogName": "歌舞片",
       "title": "歌舞片",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "huayu-shaw-comedy",
+    "title": "邵氏喜剧",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/shaw-comedy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/shaw-comedy-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "shaw-comedy",
+      "catalogName": "邵氏喜剧",
+      "title": "邵氏喜剧",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "shaw-comedy",
+      "catalogName": "邵氏喜剧",
+      "title": "邵氏喜剧",
       "genre": null
      }
     ]
@@ -1548,8 +1638,19 @@
       "addonName": "华语影院",
       "type": "movie",
       "catalogId": "lang-cantonese",
-      "catalogName": "粤语",
-      "title": "粤语",
+      "catalogName": "粤语 电影",
+      "title": "粤语 电影",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "lang-cantonese-tv",
+      "catalogName": "粤语 剧集",
+      "title": "粤语 剧集",
       "genre": null
      }
     ],
@@ -1560,8 +1661,18 @@
       "addonName": "华语影院",
       "type": "movie",
       "catalogId": "lang-cantonese",
-      "catalogName": "粤语",
-      "title": "粤语",
+      "catalogName": "粤语 电影",
+      "title": "粤语 电影",
+      "genre": null
+     },
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "lang-cantonese-tv",
+      "catalogName": "粤语 剧集",
+      "title": "粤语 剧集",
       "genre": null
      }
     ]
@@ -1671,8 +1782,19 @@
       "addonName": "华语影院",
       "type": "movie",
       "catalogId": "lang-sgmy",
-      "catalogName": "新马",
-      "title": "新马",
+      "catalogName": "新马 电影",
+      "title": "新马 电影",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "lang-sgmy-tv",
+      "catalogName": "新马 剧集",
+      "title": "新马 剧集",
       "genre": null
      }
     ],
@@ -1683,8 +1805,18 @@
       "addonName": "华语影院",
       "type": "movie",
       "catalogId": "lang-sgmy",
-      "catalogName": "新马",
-      "title": "新马",
+      "catalogName": "新马 电影",
+      "title": "新马 电影",
+      "genre": null
+     },
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "lang-sgmy-tv",
+      "catalogName": "新马 剧集",
+      "title": "新马 剧集",
       "genre": null
      }
     ]
