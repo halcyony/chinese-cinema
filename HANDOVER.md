@@ -4,6 +4,7 @@
 
 ## State (25 Dec 2026)
 - **Live: 56 hand-picked lists, 54 tiles.** Added 25 Dec: 598 films and dramas, each with at least one result in the source check (`tools/check-list.mjs`, run inside the owner's subtitle container; episode 1 for dramas), and 21 singing and variety shows (645 episodes, official channels, every video checked as playable in Singapore). New tiles: 歌唱综艺 and 邵氏喜剧. The decade tiles now hold up to 120 films.
+- Imported in the parents' profile on 25 Dec 2026, 17:03, and looked at in Nuvio Desktop: 54 tiles, the singing tile with its 21 shows, scores on 高分电影. No singing show was played there. To go back, import `collections.json` of commit `0af6f6d`.
 - **235 checked titles are not on the lists** (`data/no-source.txt`). Their result is not certain: one indexer had reached its 100 requests a day and one torrent source timed out during the check. They are being checked again, 70 a night from 26 Dec 01:00 (`/tmp/again.json` in the container; lost if the container is redeployed).
 - **Scores** (`data/scores.json`): the text after the year under a poster. 豆瓣 for films in its public Top 250, else 金马奖 or 金像奖 for a best film, else 评分 from TMDB with at least 100 votes and 6 or more. No score is shown when there is none worth showing. Nuvio takes the year from the front of the text.
 - Singing shows without Chinese in the picture (said in their description): 蒙面歌王 2015, 中国之星, 中国好歌曲. A show with missing episodes keeps the real episode numbers (fourth value of an episode in `youtube.json`).
