@@ -1,10 +1,12 @@
 import json,os,re,shutil,collections,sys
 BASE=sys.argv[1]  # public base URL, no trailing slash
-OUT='/tmp/catalog/site'; shutil.rmtree(OUT,ignore_errors=True); os.makedirs(OUT+'/addon/catalog/movie'); os.makedirs(OUT+'/addon/catalog/series'); os.makedirs(OUT+'/tiles')
+OUT=sys.argv[2] if len(sys.argv)>2 else '/tmp/catalog/site'; shutil.rmtree(OUT,ignore_errors=True); os.makedirs(OUT+'/addon/catalog/movie'); os.makedirs(OUT+'/addon/catalog/series'); os.makedirs(OUT+'/tiles')
 db=json.load(open('dbx.json')); db['m310301'][0]='方世玉大破梅花桩'
 picks=collections.OrderedDict()
 for l in open('picks.txt'):
-    p=l.split(); picks.setdefault(p[0],[]).append((p[1],p[2:]))
+    p=l.split()
+    if not p: continue
+    picks.setdefault(p[0],[]).append((p[1],p[2:]))
 # dramas that play from an official YouTube channel get their own id, details page and play data
 YT=json.load(open('youtube.json')); ytid={str(y['tmdb']) if y['tmdb'] else y['id']:y['id'] for y in YT}
 for y in YT:
@@ -69,8 +71,9 @@ for y in YT:
     m.update(releaseInfo=y['year'],description=y['about'],cast=y['cast'],background=y.get('bg') or BASE+'/tiles/'+next((t for t in list(picks) if any(str(y['tmdb'] or y['id']) in ids for k,ids in picks[t] if k=='s')),'tv-hk')+'-bg.jpg')
     m['videos']=[]
     for se,eps in y['seasons'].items():
-        for j,e in enumerate(eps,1):
-            n=e[3] if len(e)>3 else j  # a show with missing episodes keeps the real numbers
+        n=0
+        for e in eps:
+            n=e[3] if len(e)>3 else n+1  # a show with missing episodes keeps the real numbers
             v,mins=e[:2]; t=e[2] if len(e)>2 else f'第{n}集'; i=f"{y['id']}:{se}:{n}"
             st=[{'name':'YouTube '+y['lang'],'title':f"{t}\n{y['channel']}",'ytId':v,'behaviorHints':{'bingeGroup':y['id']}},{'name':'YouTube 应用','title':'在 YouTube 应用中打开','externalUrl':'https://www.youtube.com/watch?v='+v}]
             # the play data is also in the details page, so a new show plays before Nuvio has re-read the manifest

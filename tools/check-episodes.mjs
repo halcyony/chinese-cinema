@@ -32,8 +32,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const episodes = [];
 for (const show of JSON.parse(readFileSync(SRC, 'utf8'))) {
   for (const [season, list] of Object.entries(show.seasons)) {
-    list.forEach(([id], i) =>
-      episodes.push({ id, show: show.id, name: show.name, channel: show.channel, season: Number(season), episode: i + 1 })
+    list.forEach(([id, , , n], i) =>
+      episodes.push({ id, show: show.id, name: show.name, channel: show.channel, season: Number(season), episode: n ?? i + 1 })
     );
   }
 }
@@ -116,7 +116,7 @@ const removed = ids.filter((id) => [400, 404].includes(answer(id)));
 let result;
 const tooMany = (n) => n > Math.max(20, ids.length * 0.1);
 // On the first run many closed videos can be normal, later a jump means trouble.
-const newlyClosed = before ? closed.filter((id) => !knownEmbedOff.has(id)) : [];
+const newlyClosed = before?.checked ? closed.filter((id) => !knownEmbedOff.has(id)) : [];
 const fine = ids.filter((id) => answer(id) === 200).length;
 if (fine < ids.length / 2 || tooMany(noAnswer.length) || tooMany(newlyClosed.length) || tooMany(removed.length) || lockUnknown > samples.length * 0.2 + 2) {
   result = {

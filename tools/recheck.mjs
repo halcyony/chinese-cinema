@@ -10,10 +10,10 @@ const done = existsSync(out) ? JSON.parse(readFileSync(out, 'utf8')) : {};
 const night = () => { const d = new Date(Date.now() + 288e5); d.setUTCHours(1, 0, 0, 0); let t = +d - 288e5; if (t <= Date.now()) t += 864e5; return t; };
 console.log('to do', todo.filter((k) => !done[k]).length); let n = 0; await wait((night() - Date.now()) / 1000);
 for (const k of todo) {
-  if (done[k]) continue; if (n && n % 70 === 0) await wait((night() - Date.now()) / 1000); n++; const show = k[0] === 't';
+  if (done[k] && done[k] !== 'x') continue; if (n && n % 70 === 0) await wait((night() - Date.now()) / 1000); n++; const show = k[0] === 't';
   try {
     const r = await fetch(`${base}/stream/${show ? 'series' : 'movie'}/${show ? encodeURIComponent(ids[k] + ':1:1') : ids[k]}.json`, { headers: { 'User-Agent': 'AIO-source-check (chinese-cinema)' }, signal: AbortSignal.timeout(90000) });
-    const s = (await r.json()).streams || []; const t = (v) => v.streamData?.type;
+    if (!r.ok) throw 0; const s = (await r.json()).streams || []; const t = (v) => v.streamData?.type;
     const real = s.filter((v) => (v.url || v.nzbUrl || v.infoHash) && !['statistic', 'error', 'info', 'external', 'youtube'].includes(t(v)));
     done[k] = real.length + '/' + (s.filter((v) => t(v) === 'error').map((v) => (/altHUB/.test(JSON.stringify(v)) ? 'a' : /ComeTorz/.test(JSON.stringify(v)) ? 'c' : 'o')).sort().join('') || '-');
   } catch { done[k] = 'x'; }
