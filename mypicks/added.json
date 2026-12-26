@@ -1,15 +1,8 @@
 {
  "last": {
   "day": "2026-12-27",
-  "added": 13,
-  "left": [
-   {
-    "list": "wits-series",
-    "imdb": "tt39201866",
-    "title": "100 Days of Deception",
-    "why": "that id is \"100 Days of Lies\""
-   }
-  ]
+  "added": 2,
+  "left": []
  },
  "added": [
   {
@@ -166,6 +159,30 @@
     "poster": "https://images.metahub.space/poster/medium/tt44766123/img",
     "posterShape": "poster",
     "releaseInfo": "2026 · ★ 7.9"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "wits-series",
+   "meta": {
+    "id": "tmdb:293607",
+    "type": "series",
+    "name": "100 Days of Lies",
+    "poster": "https://images.metahub.space/poster/medium/tt39201866/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "g-drama-series",
+   "meta": {
+    "id": "tmdb:293607",
+    "type": "series",
+    "name": "100 Days of Lies",
+    "poster": "https://images.metahub.space/poster/medium/tt39201866/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026"
    }
   }
  ]
