@@ -1,0 +1,35 @@
+# When mypicks/queue.tsv changes: looks the titles up, puts them in their lists
+# (tools/add-titles.mjs) and publishes. Free, no keys.
+name: Add titles
+on:
+  push:
+    branches: [main]
+    paths: [mypicks/queue.tsv]
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: daily-picks
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add
+        run: |
+          node tools/add-titles.mjs
+          python3 tools/end-pages.py mypicks/addon
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A mypicks/queue.tsv mypicks/added.json mypicks/addon/catalog
+          git diff --cached --quiet && exit 0
+          git config user.name 'add-titles'
+          git config user.email 'actions@users.noreply.github.com'
+          git commit -m "My Picks: new titles $(TZ=Asia/Singapore date +%F)"
+          git pull --rebase
+          git push
+          # A push by a workflow does not republish the site by itself.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
