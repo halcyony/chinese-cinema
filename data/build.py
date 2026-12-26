@@ -101,3 +101,4 @@ json.dump({'id':AID,'version':'1.1.0','name':ANAME,'description':'Hand-picked Ch
 json.dump(cols,open(OUT+'/collections.json','w'),ensure_ascii=False,indent=1)
 print(len(cats),'lists',len(cols),'rows',sum(len(c['folders']) for c in cols),'tiles; entries',sum(len(json.load(open(f'{OUT}/addon/catalog/{c["type"]}/{c["id"]}.json'))['metas']) for c in cats))
 for t in ('era-60','era-70','era-80','era-90','era-00'): print(t,len(picks[t][0][1]),' '.join(db['m'+x][0] for x in picks[t][0][1][:10]))
+import subprocess; subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../tools/end-pages.py'),OUT+'/addon'],check=True)
