@@ -970,6 +970,105 @@
       "genre": null
      }
     ]
+   },
+   {
+    "id": "my-secondscreen",
+    "title": "Second Screen",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/secondscreen.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "secondscreen-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "secondscreen-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-clever",
+    "title": "Smartest in the Room",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/clever.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "clever-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "clever-films",
+      "catalogName": "My picks: Films",
+      "title": "My picks: Films",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-wits",
+    "title": "Battle of Wits",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/wits.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "wits-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "wits-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
    }
   ]
  },
@@ -1669,6 +1768,72 @@
       "addonName": "My Picks",
       "type": "series",
       "catalogId": "gems-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-finished",
+    "title": "Finished Shows",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/finished.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "finished-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "finished-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ]
+   },
+   {
+    "id": "my-shortrun",
+    "title": "Short Seasons",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/print/shortrun.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "shortrun-series",
+      "catalogName": "My picks: Series",
+      "title": "My picks: Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "shortrun-series",
       "catalogName": "My picks: Series",
       "title": "My picks: Series",
       "genre": null
