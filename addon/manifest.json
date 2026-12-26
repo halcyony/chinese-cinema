@@ -35,6 +35,20 @@
  "catalogs": [
   {
    "type": "movie",
+   "id": "today-film",
+   "name": "今日推荐 电影",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "today-tv",
+   "name": "今日推荐 剧集",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
    "id": "top-movies",
    "name": "高分电影",
    "showInHome": false,

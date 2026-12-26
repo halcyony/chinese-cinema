@@ -8,6 +8,61 @@
   "showAllTab": false,
   "folders": [
    {
+    "id": "huayu-today",
+    "title": "今日推荐",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/today.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "heroBackdropUrl": "https://halcyony.github.io/chinese-cinema/tiles/today-bg.jpg",
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "today-film",
+      "catalogName": "今日推荐 电影",
+      "title": "电影",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "today-tv",
+      "catalogName": "今日推荐 剧集",
+      "title": "剧集",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "movie",
+      "catalogId": "today-film",
+      "catalogName": "今日推荐 电影",
+      "title": "电影",
+      "genre": null
+     },
+     {
+      "addonId": "org.huayu.cinema",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/addon",
+      "addonName": "华语影院",
+      "type": "series",
+      "catalogId": "today-tv",
+      "catalogName": "今日推荐 剧集",
+      "title": "剧集",
+      "genre": null
+     }
+    ]
+   },
+   {
     "id": "huayu-new-movies",
     "title": "新片",
     "coverImageUrl": "https://halcyony.github.io/chinese-cinema/tiles/new-movies.jpg",

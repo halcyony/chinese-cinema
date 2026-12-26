@@ -43,3 +43,6 @@
 - Films: 642 have not been checked for sources. About 1 in 15 probably has none.
 - This add-on must stay below the main details add-on in Nuvio's add-on list: Nuvio uses the first one that offers details for some screens.
 - YouTube refuses searches after about 110 in a few minutes. Reading channel playlists slowly works.
+
+## Daily picks (since 26 Dec 2026)
+`tools/daily.mjs` chooses the titles of 今日推荐 (`today-film`, `today-tv`) and of Tonight in My Picks (`tonight-films`, `tonight-series`) from the published lists, by fixed rules and the date. The workflow "Daily picks" runs it at 04:17 Singapore time and commits the four lists and `data/daily.json` (when each title was last shown; none returns within 60 days). Builds keep the lists that are there. A list named `hesui` (贺岁片), once it exists, is used around Chinese New Year. By hand: `node tools/daily.mjs [date]`, or run the workflow.

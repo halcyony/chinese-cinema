@@ -1,0 +1,27 @@
+# Every morning: today's titles for 今日推荐 and Tonight (tools/daily.mjs). Free, no keys.
+name: Daily picks
+on:
+  schedule:
+    - cron: '17 20 * * *' # 04:17 in Singapore
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-picks
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick
+        run: node tools/daily.mjs
+      - name: Publish
+        run: |
+          git add data/daily.json addon/catalog/movie/today-film.json addon/catalog/series/today-tv.json mypicks/addon/catalog/movie/tonight-films.json mypicks/addon/catalog/series/tonight-series.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'daily-picks'
+          git config user.email 'actions@users.noreply.github.com'
+          git commit -m "Daily picks $(TZ=Asia/Singapore date +%F)"
+          git pull --rebase
+          git push
