@@ -1,0 +1,172 @@
+{
+ "last": {
+  "day": "2026-12-27",
+  "added": 13,
+  "left": [
+   {
+    "list": "wits-series",
+    "imdb": "tt39201866",
+    "title": "100 Days of Deception",
+    "why": "that id is \"100 Days of Lies\""
+   }
+  ]
+ },
+ "added": [
+  {
+   "day": "2026-12-27",
+   "list": "g-comedy-films",
+   "meta": {
+    "id": "tmdb:950028",
+    "type": "movie",
+    "name": "The Invite",
+    "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026 · ★ 7.5"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "revenge-series",
+   "meta": {
+    "id": "tmdb:287238",
+    "type": "series",
+    "name": "Furious",
+    "poster": "https://images.metahub.space/poster/medium/tt36303968/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "g-crime-series",
+   "meta": {
+    "id": "tmdb:287238",
+    "type": "series",
+    "name": "Furious",
+    "poster": "https://images.metahub.space/poster/medium/tt36303968/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "edge-series",
+   "meta": {
+    "id": "tmdb:287238",
+    "type": "series",
+    "name": "Furious",
+    "poster": "https://images.metahub.space/poster/medium/tt36303968/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "g-drama-series",
+   "meta": {
+    "id": "tmdb:258165",
+    "type": "series",
+    "name": "East of Eden",
+    "poster": "https://images.metahub.space/poster/medium/tt21097264/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026 · ★ 8.1"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "g-mini-series",
+   "meta": {
+    "id": "tmdb:258165",
+    "type": "series",
+    "name": "East of Eden",
+    "poster": "https://images.metahub.space/poster/medium/tt21097264/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026 · ★ 8.1"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "ambition-series",
+   "meta": {
+    "id": "tmdb:305644",
+    "type": "series",
+    "name": "Four Hands, Two Sonatas",
+    "poster": "https://images.metahub.space/poster/medium/tt39368345/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026 · ★ 8.7"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "g-drama-series",
+   "meta": {
+    "id": "tmdb:305644",
+    "type": "series",
+    "name": "Four Hands, Two Sonatas",
+    "poster": "https://images.metahub.space/poster/medium/tt39368345/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026 · ★ 8.7"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "kfilm-films",
+   "meta": {
+    "id": "tmdb:1483525",
+    "type": "movie",
+    "name": "Possible Love",
+    "poster": "https://images.metahub.space/poster/medium/tt37803364/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026 · ★ 7.7"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "g-drama-films",
+   "meta": {
+    "id": "tmdb:1483525",
+    "type": "movie",
+    "name": "Possible Love",
+    "poster": "https://images.metahub.space/poster/medium/tt37803364/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026 · ★ 7.7"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "g-horror-films",
+   "meta": {
+    "id": "tmdb:1423191",
+    "type": "movie",
+    "name": "Resident Evil",
+    "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "survival-films",
+   "meta": {
+    "id": "tmdb:1423191",
+    "type": "movie",
+    "name": "Resident Evil",
+    "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026"
+   }
+  },
+  {
+   "day": "2026-12-27",
+   "list": "g-doc-films",
+   "meta": {
+    "id": "tmdb:1755291",
+    "type": "movie",
+    "name": "Naza",
+    "poster": "https://images.metahub.space/poster/medium/tt44766123/img",
+    "posterShape": "poster",
+    "releaseInfo": "2026 · ★ 7.9"
+   }
+  }
+ ]
+}
