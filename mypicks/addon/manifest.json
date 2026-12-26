@@ -35,6 +35,20 @@
  "catalogs": [
   {
    "type": "movie",
+   "id": "tonight-films",
+   "name": "Tonight Films",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "series",
+   "id": "tonight-series",
+   "name": "Tonight Series",
+   "showInHome": false,
+   "extra": []
+  },
+  {
+   "type": "movie",
    "id": "magic-films",
    "name": "Magic & Witches Films",
    "showInHome": false,

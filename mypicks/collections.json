@@ -8,6 +8,60 @@
   "showAllTab": false,
   "folders": [
    {
+    "id": "my-tonight",
+    "title": "Tonight",
+    "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/tonight.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "tonight-films",
+      "catalogName": "Films",
+      "title": "Films",
+      "genre": null
+     },
+     {
+      "provider": "addon",
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "tonight-series",
+      "catalogName": "Series",
+      "title": "Series",
+      "genre": null
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "movie",
+      "catalogId": "tonight-films",
+      "catalogName": "Films",
+      "title": "Films",
+      "genre": null
+     },
+     {
+      "addonId": "org.wl.picks",
+      "addonBaseUrl": "https://halcyony.github.io/chinese-cinema/mypicks/addon",
+      "addonName": "My Picks",
+      "type": "series",
+      "catalogId": "tonight-series",
+      "catalogName": "Series",
+      "title": "Series",
+      "genre": null
+     }
+    ]
+   },
+   {
     "id": "my-n-films",
     "title": "New Films",
     "coverImageUrl": "https://halcyony.github.io/chinese-cinema/mypicks/tiles/light/n-films.jpg",

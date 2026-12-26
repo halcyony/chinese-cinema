@@ -49,7 +49,7 @@ AUTO={
 'new-movies':[('新片','MOVIE','primary_release_date.desc',F(withOriginalLanguage='zh|cn',voteCountGte=10)),('热门','MOVIE','popularity.desc',F(withOriginalLanguage='zh|cn',voteCountGte=20,releaseDateGte='2024-01-01'))],
 'new-dramas':[('新剧','TV','first_air_date.desc',F(withOriginalLanguage='zh|cn',withGenres='18',voteCountGte=3)),('热播','TV','popularity.desc',F(withOriginalLanguage='zh|cn',withGenres='18',releaseDateGte='2024-01-01'))],
 'top-movies':[('自动更新','MOVIE','vote_average.desc',F(withOriginalLanguage='zh|cn',voteCountGte=150))]}
-ROWS=[('xin','新片新剧',['new-movies','new-dramas','top-movies','top-dramas','family','tv-singing']),
+ROWS=[('xin','新片新剧',['today','new-movies','new-dramas','top-movies','top-dramas','family','tv-singing']),
 ('shaw','邵氏经典',['shaw-wuxia','shaw-kungfu','zhangche','chuyuan','liujialiang','hujinquan','huangmei','shaw-musical','shaw-comedy']),
 ('stars','明星',['star-chenglong','star-zhourunfa','star-zhouxingchi','star-dilong','star-wangyu','star-hongjinbao','star-lixiaolong','star-lilianjie','star-linzhengying','star-xuguanwen']),
 ('hk','港片',['hk-kungfucomedy','hk-golden','hk-kungfu','hk-wuxia','hk-comedy','hk-cops','hk-gamble','ghosts','myth-movies']),
@@ -63,6 +63,11 @@ for rid,rt,tiles in ROWS:
     fo=[]
     for t in tiles:
         src=[]
+        if t=='today':  # chosen every morning by tools/daily.mjs; a build keeps what is there
+            for ty,cid,nm in (('movie','today-film','今日推荐 电影'),('series','today-tv','今日推荐 剧集')):
+                shutil.copy(f'../addon/catalog/{ty}/{cid}.json',f'{OUT}/addon/catalog/{ty}/{cid}.json')
+                cats.append({'type':ty,'id':cid,'name':nm,'showInHome':False,'extra':[]})
+                src.append({'provider':'addon','addonId':AID,'addonBaseUrl':BASE+'/addon','addonName':ANAME,'type':ty,'catalogId':cid,'catalogName':nm,'title':nm[5:],'genre':None})
         for k,ids in picks.get(t,[]):
             # tiles that had films only keep their old list id, so an older import still works
             ty='movie' if k=='m' else 'series'; cid=t+('' if len(picks[t])==1 or (k=='m' and t in FILMS_FIRST) else '-'+('film' if k=='m' else 'tv')); nm=TIT[t]+('' if len(picks[t])==1 else (' 电影' if k=='m' else ' 剧集'))
