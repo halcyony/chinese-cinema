@@ -1,5 +1,6 @@
 import json,os,re,shutil,collections,sys
 BASE=sys.argv[1]  # public base URL, no trailing slash
+assert '.invalid' not in BASE or len(sys.argv)>2,'test address: give a separate output folder, not a public address'
 OUT=sys.argv[2] if len(sys.argv)>2 else '/tmp/catalog/site'; shutil.rmtree(OUT,ignore_errors=True); os.makedirs(OUT+'/addon/catalog/movie'); os.makedirs(OUT+'/addon/catalog/series'); os.makedirs(OUT+'/tiles')
 db=json.load(open('dbx.json')); db['m310301'][0]='方世玉大破梅花桩'
 picks=collections.OrderedDict()
@@ -12,6 +13,7 @@ YT=json.load(open('youtube.json')); ytid={str(y['tmdb']) if y['tmdb'] else y['id
 for y in YT:
     if not y['tmdb']: db['t'+y['id']]=[y['name'],y['year'],y['poster'],'8']
 SC=json.load(open('scores.json'))
+WAIT=set()  # titles without a source: shown last, grey poster (grey/), 暂无片源
 def info(k,x,y):
     # the line under a poster: the year, then a score or a best-film award where there is one worth showing
     s=SC.get(('m' if k=='m' else 't')+x); return f'{y} · {s}' if y and s else y
@@ -22,6 +24,7 @@ def item(k,x):
     elif po: d['poster']=('https://artworks.thetvdb.com/banners/'+po[2:]+'.jpg') if po.startswith('T:') else f'https://image.tmdb.org/t/p/w500/{po}.jpg'
     d['posterShape']='poster'
     if y: d['releaseInfo']=info(k,x,y)
+    if (k,x) in WAIT: d['poster']=f"{BASE}/grey/{'m' if k=='m' else 't'}{x}.jpg"; d['releaseInfo']=(y+' · ' if y else '')+'暂无片源'
     return d
 # decades come from the same hand-picked films, most-picked first
 cnt=collections.Counter(); first={}
@@ -32,6 +35,14 @@ for n,(tid,g) in enumerate(picks.items()):
 for tid,a,b in (('era-60',1950,1969),('era-70',1970,1979),('era-80',1980,1989),('era-90',1990,1999),('era-00',2000,2009)):
     xs=[x for x in cnt if a<=int(db['m'+x][1] or 0)<=b]; xs.sort(key=lambda x:(-cnt[x],first[x],-float(db['m'+x][3] or 0)))
     picks[tid]=[('m',xs[:120])]
+# after the decades, so those hold playable films only
+have={(k,x) for g in picks.values() for k,ids in g for x in ids}
+for l in open('waiting.txt'):
+    p=l.split()
+    if not p or p[0]=='#': continue
+    new=[x for x in p[2:] if (p[1],x) not in have]; WAIT|={(p[1],x) for x in new}
+    g=next((n for n,(k,_) in enumerate(picks[p[0]]) if k==p[1]),None)
+    assert g is not None,l; picks[p[0]][g]=(p[1],picks[p[0]][g][1]+new)
 TIT=dict(l.rstrip('\n').split('|') for l in open('titles.txt'))
 F=lambda **k:k
 AUTO={
