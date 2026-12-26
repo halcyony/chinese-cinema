@@ -4,8 +4,13 @@ on:
   schedule:
     - cron: '17 20 * * *' # 04:17 in Singapore
   workflow_dispatch:
+    inputs:
+      day:
+        description: 'Date to pick for (YYYY-MM-DD), empty for today'
+        default: ''
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: daily-picks
 jobs:
@@ -15,8 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Pick
-        run: node tools/daily.mjs
+        run: node tools/daily.mjs $DAY
+        env:
+          DAY: ${{ inputs.day }}
       - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add data/daily.json addon/catalog/movie/today-film.json addon/catalog/series/today-tv.json mypicks/addon/catalog/movie/tonight-films.json mypicks/addon/catalog/series/tonight-series.json
           git diff --cached --quiet && exit 0
@@ -25,3 +34,5 @@ jobs:
           git commit -m "Daily picks $(TZ=Asia/Singapore date +%F)"
           git pull --rebase
           git push
+          # A push by a workflow does not republish the site by itself.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
