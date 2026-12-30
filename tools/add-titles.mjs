@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = process.env.PICKS_ROOT || path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'mypicks');
 const SOURCE = process.env.CINEMETA_URL || 'https://v3-cinemeta.strem.io';
 const MAX_RUN = 60; // titles a run
-const MAX_LIST = 160; // titles a list
+const MAX_LIST = 260; // titles a list
 const day = process.argv[2] || new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
 
 const plain = (s) => String(s || '').normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
