@@ -1,0 +1,44 @@
+# Once a week: new, well-rated titles go into the My Picks lists they fit
+# (tools/weekly_fill.py). Free. Needs the secret TMDB_KEY; without it, it rests.
+name: Weekly fill
+on:
+  schedule:
+    - cron: '37 19 * * 2' # Wednesday 03:37 in Singapore
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: daily-picks
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TMDB_KEY: ${{ secrets.TMDB_KEY }}
+    steps:
+      - name: Key
+        id: key
+        run: |
+          if [ -n "$TMDB_KEY" ]; then echo "there=yes" >> "$GITHUB_OUTPUT"; else echo "No TMDB_KEY yet, nothing to do"; fi
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.there
+      - name: Fill
+        if: steps.key.outputs.there
+        run: |
+          python3 tools/weekly_fill.py
+          python3 tools/end-pages.py mypicks/addon
+      - name: Publish
+        if: steps.key.outputs.there
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A mypicks/weekly.json mypicks/addon/catalog
+          git diff --cached --quiet && exit 0
+          git config user.name 'weekly-fill'
+          git config user.email 'actions@users.noreply.github.com'
+          git commit -m "My Picks: weekly fill $(TZ=Asia/Singapore date +%F)"
+          git pull --rebase
+          git push
+          # A push by a workflow does not republish the site by itself.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
