@@ -29,7 +29,8 @@ SPEC_LANG = {  # a country list takes that country's titles only
 SPEC_GENRE = {  # and a genre list only titles TMDB files under that genre
     'g-action': {28, 10759}, 'g-comedy': {35}, 'g-crime': {80}, 'g-drama': {18}, 'g-fantasy': {14, 10765}, 'g-horror': {27},
     'g-mystery': {9648}, 'g-romance': {10749}, 'g-scifi': {878, 10765}, 'g-thriller': {53}, 'g-war': {10752, 36}, 'g-doc': {99},
-    'g-animation': {16}, 'nordic': {80, 9648}, 'kthriller': {80, 9648, 53}, 'cthriller': {80, 9648, 53}, 'kfantasy': {10765, 14, 878, 27}}
+    'g-animation': {16}, 'nordic': {80, 9648}, 'kthriller': {80, 9648, 53}, 'cthriller': {80, 9648, 53}, 'kfantasy': {10765, 14, 878, 27},
+    'g-horror-series': {9648, 10765}}  # TMDB has no horror genre for series; the words below decide
 SPEC_WORD = {
     'g-superhero': ('superhero', 'super hero', 'super power', 'dc comics', 'marvel'),
     'g-horror-series': ('horror', 'ghost', 'vampire', 'zombie', 'demon', 'supernatural', 'witch', 'monster', 'haunted', 'slasher'),
@@ -160,7 +161,8 @@ def main():
             if any(genres[g] < .03 * n for g in x['genres']): continue
             if 16 in x['genres'] and base not in ANIMATED and genres[16] < .12 * n: continue
             if base in SPEC_LANG and not (x['lang'] in SPEC_LANG[base][0] and set(x['from']) & SPEC_LANG[base][1]): continue
-            if base in SPEC_GENRE and not x['genres'] & SPEC_GENRE[base]: continue
+            filed = SPEC_GENRE.get(name) or SPEC_GENRE.get(base)
+            if filed and not x['genres'] & filed: continue
             must = SPEC_WORD.get(name) or SPEC_WORD.get(base)
             if must and not any(q in w for w in x['words'] for q in must): continue
             if name in SHAPE and not SHAPE[name](x): continue
