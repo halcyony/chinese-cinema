@@ -1,0 +1,281 @@
+{
+ "day": "2027-01-01",
+ "added": [
+  {
+   "list": "cosyanime-series",
+   "id": "s254492",
+   "name": "Hana-Kimi",
+   "date": "2026-01-04"
+  },
+  {
+   "list": "twist-series",
+   "id": "s292741",
+   "name": "Nocturne",
+   "date": "2026-10-29"
+  },
+  {
+   "list": "edge-series",
+   "id": "s292741",
+   "name": "Nocturne",
+   "date": "2026-10-29"
+  },
+  {
+   "list": "g-mystery-series",
+   "id": "s292741",
+   "name": "Nocturne",
+   "date": "2026-10-29"
+  },
+  {
+   "list": "feelgood-series",
+   "id": "s274622",
+   "name": "Go for It, Nakamura-kun!!",
+   "date": "2026-04-02"
+  },
+  {
+   "list": "thai-series",
+   "id": "s282269",
+   "name": "Roller Coaster",
+   "date": "2025-08-13"
+  },
+  {
+   "list": "kthriller-series",
+   "id": "s290193",
+   "name": "Mousetrap",
+   "date": "2026-08-28"
+  },
+  {
+   "list": "heist-series",
+   "id": "s285807",
+   "name": "Nemesis",
+   "date": "2026-05-14"
+  },
+  {
+   "list": "finished-series",
+   "id": "s258348",
+   "name": "Clevatess",
+   "date": "2025-07-02"
+  },
+  {
+   "list": "feelgood-series",
+   "id": "s254492",
+   "name": "Hana-Kimi",
+   "date": "2026-01-04"
+  },
+  {
+   "list": "europe-films",
+   "id": "m1404684",
+   "name": "Just an Illusion",
+   "date": "2026-04-15"
+  },
+  {
+   "list": "ambition-series",
+   "id": "s274622",
+   "name": "Go for It, Nakamura-kun!!",
+   "date": "2026-04-02"
+  },
+  {
+   "list": "europe-films",
+   "id": "m1252037",
+   "name": "The Tank",
+   "date": "2025-09-18"
+  },
+  {
+   "list": "underdog-series",
+   "id": "s274622",
+   "name": "Go for It, Nakamura-kun!!",
+   "date": "2026-04-02"
+  },
+  {
+   "list": "feelgood-series",
+   "id": "s276349",
+   "name": "Yano-kun's Ordinary Days",
+   "date": "2025-10-01"
+  },
+  {
+   "list": "feelgood-series",
+   "id": "s285770",
+   "name": "Nice to Not Meet You",
+   "date": "2025-11-03"
+  },
+  {
+   "list": "underdog-series",
+   "id": "s254492",
+   "name": "Hana-Kimi",
+   "date": "2026-01-04"
+  },
+  {
+   "list": "europe-films",
+   "id": "m1313229",
+   "name": "Nino",
+   "date": "2025-09-17"
+  },
+  {
+   "list": "thrones-series",
+   "id": "s272484",
+   "name": "Fated Hearts",
+   "date": "2025-10-02"
+  },
+  {
+   "list": "time-films",
+   "id": "m1101383",
+   "name": "The End of Oak Street",
+   "date": "2026-08-12"
+  },
+  {
+   "list": "shortrun-series",
+   "id": "s285770",
+   "name": "Nice to Not Meet You",
+   "date": "2025-11-03"
+  },
+  {
+   "list": "ambition-series",
+   "id": "s287591",
+   "name": "In the Clear Moonlit Dusk",
+   "date": "2026-01-11"
+  },
+  {
+   "list": "short-films",
+   "id": "m1226863",
+   "name": "The Super Mario Galaxy Movie",
+   "date": "2026-04-01"
+  },
+  {
+   "list": "empires-series",
+   "id": "s262388",
+   "name": "M.I.A.",
+   "date": "2026-05-07"
+  },
+  {
+   "list": "europe-series",
+   "id": "s258462",
+   "name": "In the Mud",
+   "date": "2025-08-14"
+  },
+  {
+   "list": "detectives-series",
+   "id": "s289560",
+   "name": "CIA",
+   "date": "2026-02-23"
+  },
+  {
+   "list": "wits-series",
+   "id": "s253811",
+   "name": "Tougen Anki",
+   "date": "2025-07-11"
+  },
+  {
+   "list": "finished-series",
+   "id": "s282662",
+   "name": "With You, Our Love Will Make It Through",
+   "date": "2025-10-14"
+  },
+  {
+   "list": "binge-series",
+   "id": "s290193",
+   "name": "Mousetrap",
+   "date": "2026-08-28"
+  },
+  {
+   "list": "feelgood-films",
+   "id": "m1108427",
+   "name": "Moana",
+   "date": "2026-07-08"
+  },
+  {
+   "list": "g-crime-series",
+   "id": "s289560",
+   "name": "CIA",
+   "date": "2026-02-23"
+  },
+  {
+   "list": "twist-series",
+   "id": "s287238",
+   "name": "Furious",
+   "date": "2026-07-27"
+  },
+  {
+   "list": "ambition-series",
+   "id": "s297438",
+   "name": "Akane-Banashi",
+   "date": "2026-04-04"
+  },
+  {
+   "list": "underdog-series",
+   "id": "s285770",
+   "name": "Nice to Not Meet You",
+   "date": "2025-11-03"
+  },
+  {
+   "list": "cosyanime-series",
+   "id": "s276349",
+   "name": "Yano-kun's Ordinary Days",
+   "date": "2025-10-01"
+  },
+  {
+   "list": "europe-series",
+   "id": "s290234",
+   "name": "Lovesick",
+   "date": "2026-09-02"
+  },
+  {
+   "list": "europe-series",
+   "id": "s297464",
+   "name": "The Guest",
+   "date": "2025-09-24"
+  },
+  {
+   "list": "binge-series",
+   "id": "s220102",
+   "name": "Spider-Noir",
+   "date": "2026-05-25"
+  },
+  {
+   "list": "shortrun-series",
+   "id": "s232402",
+   "name": "S Line",
+   "date": "2025-07-11"
+  },
+  {
+   "list": "europe-series",
+   "id": "s290232",
+   "name": "I'm Not Afraid",
+   "date": "2026-07-08"
+  },
+  {
+   "list": "binge-series",
+   "id": "s262388",
+   "name": "M.I.A.",
+   "date": "2026-05-07"
+  },
+  {
+   "list": "edge-series",
+   "id": "s262388",
+   "name": "M.I.A.",
+   "date": "2026-05-07"
+  },
+  {
+   "list": "ambition-series",
+   "id": "s283428",
+   "name": "The Ramparts of Ice",
+   "date": "2026-04-02"
+  },
+  {
+   "list": "wits-series",
+   "id": "s287238",
+   "name": "Furious",
+   "date": "2026-07-27"
+  },
+  {
+   "list": "underdog-series",
+   "id": "s287591",
+   "name": "In the Clear Moonlit Dusk",
+   "date": "2026-01-11"
+  },
+  {
+   "list": "g-thriller-films",
+   "id": "m1242265",
+   "name": "Fuze",
+   "date": "2025-09-05"
+  }
+ ]
+}
