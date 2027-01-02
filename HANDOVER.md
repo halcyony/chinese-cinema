@@ -4,7 +4,7 @@
 
 ## What is where
 - `data/picks.txt`: the hand-picked lists. `data/youtube.json`: shows that official channels offer in full. `data/scores.json`: the text after the year under a poster.
-- `data/build.py` builds `addon/` and `collections.json`. The other files in `data/` are its input or the output of the checks in `tools/`.
+- `data/build.py` builds `addon/` and `collections.json`. The other files in `data/` are its input.
 - Three tiles (new-movies, new-dramas, top-movies) are TMDB queries that Nuvio runs itself.
 - `lang-sgmy` and `lang-cantonese` keep their old list id for films, so an older import still works.
 - Nuvio takes the year from the front of a poster text. A show with missing episodes keeps the real episode numbers (fourth value of an episode in `youtube.json`).
