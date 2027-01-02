@@ -1,4 +1,4 @@
-// Chooses today's titles for 今日推荐 (parents) and Tonight (My Picks) from the
+// Chooses today's titles for 今日推荐 and Tonight (My Picks) from the
 // published lists and writes them as four small lists. No network, no keys.
 //   node tools/daily.mjs [YYYY-MM-DD]    (default: today in Singapore)
 // The same day always gives the same titles. data/daily.json remembers when a
@@ -37,7 +37,7 @@ const SHOWS = 'series';
 // One slot is a list of choices, tried in order until one has a title left.
 // A choice is one list id or several that count as one pool.
 const STARS = ['star-chenglong', 'star-zhourunfa', 'star-zhouxingchi', 'star-dilong', 'star-wangyu', 'star-hongjinbao'];
-function parents() {
+function family() {
   const stars = shuffle(STARS, 'stars');
   const festive = newYear ? [['hesui'], ['hesui']] : [];
   const films = [
@@ -125,7 +125,7 @@ function choose(type, slots, lists, shown) {
 const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : {};
 const report = [];
 for (const [who, base, make, films, shows] of [
-  ['parents', `${ROOT}/addon/catalog`, parents, 'today-film', 'today-tv'],
+  ['parents', `${ROOT}/addon/catalog`, family, 'today-film', 'today-tv'],
   ['mine', `${ROOT}/mypicks/addon/catalog`, mine, 'tonight-films', 'tonight-series'],
 ]) {
   const lists = readLists(base);
